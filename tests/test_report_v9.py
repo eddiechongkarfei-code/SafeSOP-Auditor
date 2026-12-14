@@ -159,7 +159,7 @@ def test_pdf_messages():
 
 # ---------------------------------------------------------------- P0-2 evidence for every finding
 def test_p0_evidence():
-    data = (ROOT / "测试材料" / "SafeSOP test - acid and ether.docx").read_bytes()
+    data = (ROOT / "sample_sops" / "SafeSOP test - acid and ether.docx").read_bytes()
     r = audit.analyse(audit.read_upload("t.docx", data), lambda t: [])
     by_n = {s["n"]: s["text"] for s in r["steps"]}
     bad = [f["title"] for f in r["findings"] if f["step"] is not None and not (f.get("quote") and f["quote"].rstrip("…")[:40] in by_n[f["step"]])]

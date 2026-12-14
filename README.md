@@ -26,6 +26,10 @@ finding → revised SOP with every change marked.
 
 The output is a draft for review by a qualified person, not a replacement for your institution's safety approval.
 
+## Testing
+See [TESTING.md](TESTING.md): 525 automated tests, a sample SOP with planted hazards in `sample_sops/`, and the
+expected results.
+
 ## Details
 
 Upload or paste a lab SOP. The agent splits it into steps, finds chemicals, equipment and reaction

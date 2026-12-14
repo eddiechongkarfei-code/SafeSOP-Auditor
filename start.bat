@@ -16,6 +16,7 @@ if defined PY goto run
 
 if not defined FIRST (
   echo Python was not found. Install Python 3.10 or newer from python.org and tick "Add python.exe to PATH".
+  echo Python not found. Install Python 3.10 or newer from python.org and tick "Add python.exe to PATH".
   echo 没有找到 Python。请从 python.org 安装 Python 3.10 或更新版本，安装时勾选 "Add python.exe to PATH"。
   pause
   exit /b 1
@@ -25,6 +26,7 @@ echo Some packages SafeSOP needs are missing for this Python:
 echo Run this command once, then double-click start.bat again:
 echo     %FIRST% -m pip install -r requirements.txt
 echo.
+echo This Python is missing packages SafeSOP needs. Run the command above, then double-click start.bat again.
 echo 这个 Python 缺少 SafeSOP 需要的依赖。请先运行上面那一行命令，然后再双击 start.bat。
 pause
 exit /b 1
