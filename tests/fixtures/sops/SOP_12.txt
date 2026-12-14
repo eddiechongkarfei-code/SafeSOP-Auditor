@@ -1,0 +1,14 @@
+Grignard Reaction of Bromobenzene and Magnesium in Anhydrous
+Diethyl Ether
+SOP_12 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Place 0.50 g of dry magnesium turnings and a small crystal of iodine into a flame-dried 100
+mL round-bottom flask fitted with a reflux condenser.
+2. Add 15 mL of anhydrous diethyl ether and 2.1 mL of bromobenzene dropwise via an addition
+funnel.
+3. Warm gently with a heating mantle to initiate reflux and maintain gentle reflux for 30 minutes
+until most of the magnesium dissolves.
+4. Cool the flask, add a solution of 3.0 g of benzophenone in 15 mL of anhydrous diethyl ether
+dropwise, and stir for 15 minutes.
+5. Pour the reaction mixture onto crushed ice containing 20 mL of 10% H2SO4, separate the
+ether layer, and evaporate the solvent.

@@ -1,0 +1,30 @@
+Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Densities
+Difficulty: Low
+Density of Liquids and Solids
+Objectives
+To determine the density of water, an unknown liquid and a metal.
+Introduction
+Density is the ratio of mass to volume. It is an intensive property that can be used to identify a substance.
+Procedure
+Materials and Equipment
+50-mL graduated cylinder, 10-mL pipet, analytical balance, unknown metal sample, isopropanol, thermometer.
+Safety
+Isopropanol is flammable. Wear safety goggles and gloves throughout the experiment.
+Part A: Density of Water
+1. Weigh a clean, dry 50-mL beaker on the analytical balance and record its mass.
+2. Pipet 10.00 mL of deionized water into the beaker.
+3. Weigh the beaker and water and record the mass.
+4. Measure the temperature of the water.
+Part B: Density of an Unknown Liquid
+1. Rinse the pipet with two small portions of isopropanol.
+2. Pipet 10.00 mL of isopropanol into the dry beaker and weigh it.
+3. Pour the isopropanol into the waste container provided by your instructor.
+Part C: Density of a Metal
+1. Add about 25 mL of water to the graduated cylinder and record the volume.
+2. Weigh the metal sample and slide it gently into the cylinder.
+3. Record the new volume.
+Data Analysis
+Calculate the density of each sample.
+Pre-laboratory Assignment
+1. What is density?
+2. Why must the beaker be dry?

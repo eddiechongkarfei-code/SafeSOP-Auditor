@@ -1,0 +1,7 @@
+Iodometric Determination of Copper in Brass
+Procedure
+1. Weigh about 0.3 g of brass turnings into a 250 mL conical flask.
+2. In the fume hood, add 10 mL of concentrated nitric acid and warm gently until the brass dissolves.
+3. Boil the solution to a small volume, cool and add 10 mL of water.
+4. Neutralise with ammonia, then add acetic acid and 2 g of potassium iodide.
+5. Titrate the liberated iodine with sodium thiosulfate using starch indicator.

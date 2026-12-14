@@ -1,0 +1,12 @@
+Lithiation with n-Butyllithium (n-BuLi) in THF/Hexanes at -78 C
+SOP_15 | Source: http://www.orgsyn.org/demo.aspx?prep=V83P0103
+Procedure
+1. Charge a dry 250 mL round-bottom flask with 4.14 g of 1-bromonaphthalene and 50 mL of
+anhydrous THF.
+2. Cool the solution to -78 C in a dry ice/acetone bath.
+3. Draw 8.8 mL of 2.5 M n-BuLi in hexanes into a plastic syringe and add it dropwise to the
+cooled solution over 15 minutes.
+4. Stir at -78 C for 45 minutes, then add 2.0 mL of anhydrous DMF dropwise and allow the
+mixture to warm to room temperature.
+5. Pour the reaction mixture into 50 mL of saturated aqueous NH4Cl, extract with diethyl ether,
+and evaporate the solvent.

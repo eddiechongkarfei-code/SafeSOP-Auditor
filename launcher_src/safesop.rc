@@ -1,0 +1,20 @@
+1 ICON "safesop.ico"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "FileDescription", "SafeSOP Auditor launcher"
+      VALUE "ProductName", "SafeSOP Auditor"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "OriginalFilename", "SafeSOP.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

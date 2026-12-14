@@ -1,0 +1,11 @@
+Glass Etching and Silicate Digestion Using 48% Hydrofluoric Acid
+(HF)
+SOP_19 | Source: https://www.ehs.washington.edu/system/files/resources/hf-sop.pdf
+Procedure
+1. Weigh 0.25 g of powdered silicate sample into a 100 mL borosilicate glass beaker.
+2. Add 5 mL of concentrated HNO3 and 10 mL of 48% hydrofluoric acid (HF) to the sample.
+3. Heat the beaker on a hot plate at 120 C for 2 hours until the sample dissolves and approaches
+dryness.
+4. Cool the residue, redissolve in 20 mL of 2% HNO3, and transfer to a 50 mL volumetric flask.
+5. Dilute to volume with deionized water and dispose of excess acid down the sink with plenty
+of water.

@@ -1,0 +1,9 @@
+Cleaning NMR Tubes and Dissolving Gold Using Aqua Regia
+SOP_38 | Source: https://ehs.yale.edu/sites/default/files/files/sop-aqua-regia.pdf
+Procedure
+1. Rinse the dirty NMR tubes with acetone first to remove organic grease.
+2. In a 250 mL beaker, pour 30 mL of concentrated HNO3 and then add 90 mL of concentrated
+HCl to form 3:1 aqua regia.
+3. Place the NMR tubes in the bubbling orange solution for 20 minutes.
+4. Remove the tubes, rinse with deionized water, and dry in an oven.
+5. Transfer the used aqua regia into a tightly capped glass waste bottle for storage.

@@ -1,0 +1,13 @@
+Lithium Aluminum Hydride (LiAlH4) Reduction of Methyl Ben-
+zoate in THF
+SOP_14 | Source: http://www.orgsyn.org/demo.aspx?prep=CV4P0564
+Procedure
+1. Suspend 2.0 g of LiAlH4 in 40 mL of anhydrous THF in a 250 mL three-necked round-bottom
+flask equipped with a magnetic stir bar and reflux condenser.
+2. Dissolve 5.0 g of methyl benzoate in 20 mL of anhydrous THF and add it dropwise over 30
+minutes to the stirred suspension.
+3. Heat the reaction mixture at reflux for 2 hours, then cool to room temperature.
+4. Quench excess LiAlH4 by adding 2 mL of water, followed by 2 mL of 15% NaOH, and finally
+6 mL of water.
+5. Filter off the white aluminum salts, wash the filter cake with THF, and concentrate the filtrate
+under reduced pressure.

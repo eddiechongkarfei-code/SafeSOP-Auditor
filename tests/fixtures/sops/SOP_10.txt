@@ -1,0 +1,12 @@
+Iodometric Redox Titration of Vitamin C
+SOP_10 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Analytical_Chemistry_Labs
+Procedure
+1. Dissolve 1.0 g of KIO3 in deionized water in a 250 mL volumetric flask to prepare the primary
+standard.
+2. Pipet 25.0 mL of KIO3 solution into an Erlenmeyer flask, add 2.0 g of KI and 10 mL of 1 M
+H2SO4, and swirl.
+3. Add a small amount of NaHCO3 to generate a CO2 blanket, then add the Vitamin C sample
+solution.
+4. Titrate the liberated iodine with standardized Na2S2O3 solution until pale yellow, add 2 mL
+of starch indicator, and continue until the blue color disappears.
+5. Record the endpoint volume and repeat twice.

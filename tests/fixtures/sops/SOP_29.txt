@@ -1,0 +1,10 @@
+Sodium Borohydride (NaBH4) Reduction of 9-Fluorenone in Methanol
+SOP_29 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Dissolve 0.50 g of 9-fluorenone in 10 mL of methanol (MeOH) in a 50 mL Erlenmeyer flask.
+2. Add 0.15 g of sodium borohydride (NaBH4) powder in one portion and swirl as the yellow
+solution bubbles and fades.
+3. Let the reaction stand for 20 minutes at room temperature.
+4. Add 15 mL of deionized water, heat gently on a hot plate to dissolve the solid, then cool in
+an ice bath to crystallize.
+5. Isolate the white 9-fluorenol crystals by vacuum filtration and wash with cold water.

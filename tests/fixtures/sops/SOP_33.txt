@@ -1,0 +1,12 @@
+Dean-Stark Esterification of Butyl Acetate in Refluxing Toluene
+SOP_33 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)
+Procedure
+1. Charge a 100 mL round-bottom flask with 10 mL of 1-butanol, 8 mL of glacial acetic acid, 30
+mL of toluene, and 0.2 g of p-toluenesulfonic acid.
+2. Fit the flask with a Dean-Stark trap and reflux condenser, and heat at reflux (110 C) until
+the theoretical amount of water collects in the trap.
+3. Cool to room temperature and wash the organic mixture in a separatory funnel with 25 mL
+of saturated NaHCO3 solution.
+4. Separate the layers, dry the toluene layer over anhydrous Na2SO4, and remove the solvent by
+distillation.
+5. Pour the aqueous washes into the sink.

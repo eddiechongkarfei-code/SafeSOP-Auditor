@@ -1,0 +1,12 @@
+Titration of Vinegar with Standardized NaOH
+SOP_01 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/Online_Chemistry_Lab_Manual/Chem_10_Experiments/11%3A_Titration_of_Vinegar_(Experiment)
+Procedure
+1. Clean a 50 mL buret, rinse it with a small volume of standardized 0.1 M NaOH solution, and
+fill it past the zero mark. Ensure no air bubbles remain in the tip and record the initial buret
+reading.
+2. Pipet 10.0 mL of commercial vinegar (acetic acid) into a clean 250 mL Erlenmeyer flask. Add
+25 mL of distilled water and 2 drops of phenolphthalein indicator.
+3. Slowly add the NaOH titrant from the buret into the vinegar solution while swirling the flask.
+4. Approach the endpoint drop-by-drop until a faint pink color persists for at least 30 seconds.
+5. Record the final buret reading, pour the neutralized mixture down the sink, and repeat for
+two additional trials.

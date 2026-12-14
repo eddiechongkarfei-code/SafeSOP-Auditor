@@ -1,0 +1,12 @@
+Cleaning Silicon Wafers with Acid Piranha Solution
+SOP_16 | Source: https://www.bu.edu/ehs/ehs-topics/laboratory-safety/piranha-solution/
+Procedure
+1. Rinse the silicon wafers with acetone and isopropanol (IPA) to remove surface grease.
+2. Pour 100 mL of 30% H2O2 into a 500 mL glass beaker, then add 300 mL of concentrated
+H2SO4 to prepare a 3:1 piranha bath.
+3. Immerse the wafers in the hot piranha solution for 15 minutes until all organic residue is
+oxidized.
+4. Remove the wafers with tweezers, rinse thoroughly with deionized water, and dry with nitro-
+gen.
+5. Pour the remaining piranha solution into a tightly capped glass bottle for storage until next
+use.

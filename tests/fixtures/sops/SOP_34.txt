@@ -1,0 +1,12 @@
+Metal-Halogen Exchange Using Pyrophoric tert-Butyllithium (t-
+BuLi) at -78 C
+SOP_34 | Source: https://www.ehs.uci.edu/sop/pyrophoric-organolithium-sop.pdf
+Procedure
+1. Add 1.87 g of 4-bromoanisole and 30 mL of anhydrous THF to a 100 mL round-bottom flask
+and cool to -78 C in a dry ice/acetone bath.
+2. Withdraw 12.0 mL of 1.7 M tert-butyllithium (t-BuLi) in pentane using a plastic syringe and
+add it dropwise over 10 minutes.
+3. Stir the reaction at -78 C for 30 minutes.
+4. Add 1.1 mL of benzaldehyde dropwise and allow the mixture to warm to room temperature.
+5. Quench the reaction by pouring it directly into 50 mL of water, rinse the syringe with water
+in the sink, and extract with ethyl acetate.

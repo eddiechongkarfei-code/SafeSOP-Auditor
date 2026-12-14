@@ -1,0 +1,16 @@
+[Compliant SOP] Liquid-Liquid Extraction with DCM Including
+Full Controls
+SOP_06 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/04%3A_Extraction
+Procedure
+1. Wear chemical splash goggles, nitrile gloves, a buttoned flame-resistant lab coat, and closed-
+toe shoes. Perform all solvent handling inside a certified chemical fume hood with the sash
+lowered.
+2. Confirm the locations of the eyewash, safety shower, ABC fire extinguisher, and organic spill
+kit before beginning.
+3. Pour 30 mL of the aqueous mixture and 20 mL of DCM into a 125 mL separatory funnel
+clamped in the fume hood.
+4. Stopper the funnel, invert, shake gently for 15 seconds, and vent frequently with the stem
+pointed away from everyone into the back of the hood.
+5. Drain the lower DCM layer into a labeled flask, dry over anhydrous MgSO4, and filter. Dispose
+of all DCM and halogenated rinses in the labeled halogenated organic waste carboy, and
+aqueous layers in the aqueous waste container.

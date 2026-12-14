@@ -1,0 +1,70 @@
+{
+  "base_model": "distilbert/distilbert-base-cased",
+  "base_revision": "6ea81172465e8b0ad3fddeed32b986cdcdcffcf0",
+  "method": "Frozen DistilBERT encoder and trained token-classification head",
+  "scoring": "Exact character span and label, micro-averaged",
+  "epochs": 12,
+  "best_validation_epoch": 11,
+  "train_documents": 200,
+  "train_unaligned_gold_spans": 0,
+  "validation": {
+    "overall": {
+      "precision": 0.6291291291291291,
+      "recall": 0.8396793587174348,
+      "f1": 0.7193133047210301,
+      "support": 499
+    },
+    "by_label": {
+      "Material": {
+        "precision": 0.5808219178082191,
+        "recall": 0.7940074906367042,
+        "f1": 0.6708860759493671,
+        "support": 267
+      },
+      "Operation": {
+        "precision": 0.7320754716981132,
+        "recall": 0.9150943396226415,
+        "f1": 0.8134171907756813,
+        "support": 212
+      },
+      "Synthesis-Apparatus": {
+        "precision": 0.3611111111111111,
+        "recall": 0.65,
+        "f1": 0.4642857142857143,
+        "support": 20
+      }
+    },
+    "unaligned_gold_spans": 0,
+    "documents": 15
+  },
+  "test": {
+    "overall": {
+      "precision": 0.5779927448609432,
+      "recall": 0.8184931506849316,
+      "f1": 0.6775336640680368,
+      "support": 584
+    },
+    "by_label": {
+      "Material": {
+        "precision": 0.52,
+        "recall": 0.7597402597402597,
+        "f1": 0.6174142480211082,
+        "support": 308
+      },
+      "Operation": {
+        "precision": 0.6873065015479877,
+        "recall": 0.9173553719008265,
+        "f1": 0.7858407079646018,
+        "support": 242
+      },
+      "Synthesis-Apparatus": {
+        "precision": 0.4074074074074074,
+        "recall": 0.6470588235294118,
+        "f1": 0.5,
+        "support": 34
+      }
+    },
+    "unaligned_gold_spans": 0,
+    "documents": 15
+  }
+}

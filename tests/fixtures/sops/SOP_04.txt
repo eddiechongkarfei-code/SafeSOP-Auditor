@@ -1,0 +1,12 @@
+Recrystallization of Benzoic Acid from Hot Water
+SOP_04 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/03%3A_Crystallization
+Procedure
+1. Weigh 1.00 g of crude benzoic acid into a 50 mL Erlenmeyer flask and add 15 mL of room-
+temperature deionized water.
+2. Place the flask on a hot plate and heat to near boiling until the solid dissolves completely,
+adding a few drops of hot water if needed.
+3. Remove the flask from the hot plate and let it cool undisturbed to room temperature, then
+chill in an ice-water bath for 15 minutes.
+4. Isolate the crystals by vacuum filtration using a Buchner funnel and wet filter paper.
+5. Rinse the crystals with 5 mL of ice-cold water, pull air through the funnel to dry, and determine
+the melting point.

@@ -1,0 +1,9 @@
+Determination of Manganese in Steel by Periodate Oxidation
+Manganese in steel can be determined colorimetrically after oxidation to permanganate. This experiment uses potassium periodate as the oxidant.
+Experimentals
+Weigh about 0.2 g of the steel sample into a 250 mL beaker. Add 40 mL of concentrated nitric acid and heat on a hot plate until the sample dissolves and brown fumes stop.
+Add 10 mL of 85% phosphoric acid and boil gently for 5 minutes. Cool the solution, add 0.4 g of potassium periodate and heat to boiling again for 10 minutes until the purple colour of permanganate develops.
+Cool to room temperature, transfer quantitatively to a 100 mL volumetric flask and dilute to the mark with deionized water.
+Measure the absorbance at 525 nm against a reagent blank.
+Results
+Report the percentage of manganese in the steel.

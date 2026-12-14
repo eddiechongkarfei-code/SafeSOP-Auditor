@@ -1,0 +1,7 @@
+base_model/
+sds_cache/
+__pycache__/
+*.pyc
+.venv/
+*.log
+.env

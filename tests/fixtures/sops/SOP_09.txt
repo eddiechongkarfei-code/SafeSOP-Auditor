@@ -1,0 +1,12 @@
+Liquid-Liquid Extraction Using Diethyl Ether and Dichloromethane
+SOP_09 | Source: https://ocw.mit.edu/courses/5-301-chemistry-laboratory-techniques-january-iap-2012/
+Procedure
+1. Dissolve 1.5 g of the crude organic mixture in 30 mL of diethyl ether in a 125 mL separatory
+funnel.
+2. Add 20 mL of 1 M NaOH, stopper the funnel, shake vigorously for 20 seconds, and allow the
+layers to separate.
+3. Drain the lower aqueous layer into an Erlenmeyer flask and acidify it with 1 M HCl until pH
+2.
+4. Extract the acidified aqueous layer twice with 15 mL portions of DCM.
+5. Combine the DCM extracts, evaporate the solvent on a hot plate to isolate the solid, and pour
+the remaining aqueous layer down the sink.

@@ -1,0 +1,12 @@
+Oxidation of Toluene to Benzoic Acid Using Potassium Perman-
+ganate
+SOP_32 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Arenes/Reactivity_of_Arenes
+Procedure
+1. Combine 2.0 mL of toluene, 5.0 g of potassium permanganate (KMnO4), 0.5 g of NaOH, and
+50 mL of water in a 250 mL round-bottom flask.
+2. Attach a reflux condenser and heat the mixture at vigorous reflux for 2 hours until the purple
+color fades to brown MnO2.
+3. Cool the mixture and filter off the brown manganese dioxide solid through Celite.
+4. Acidify the clear filtrate with concentrated HCl until pH 2 to precipitate white benzoic acid,
+adding NaHSO3 if any purple color remains.
+5. Collect the benzoic acid by vacuum filtration and wash the MnO2 cake down the sink.

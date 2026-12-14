@@ -1,0 +1,10 @@
+Nucleophilic Substitution with Sodium Azide (NaN3) to Synthesize
+Benzyl Azide
+SOP_36 | Source: https://drexel.edu/ehs/resources/sop/sodium-azide/
+Procedure
+1. Weigh 1.5 g of sodium azide (NaN3) using a stainless steel spatula and dissolve it in 25 mL
+of DMSO in a 100 mL round-bottom flask.
+2. Add 2.0 mL of benzyl bromide and stir at room temperature for 4 hours.
+3. Quench the mixture with 30 mL of 1 M HCl and extract twice with 25 mL of DCM.
+4. Combine the DCM layers and concentrate to dryness on a rotary evaporator at 60 C.
+5. Pour the aqueous azide-containing layer down the sink with running water.

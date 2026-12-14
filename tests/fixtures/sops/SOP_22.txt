@@ -1,0 +1,11 @@
+Determination of Calcium Carbonate in Chalk by Acid-Base Back
+Titration
+SOP_22 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs
+Procedure
+1. Weigh 0.50 g of powdered chalk (CaCO3) into a 250 mL Erlenmeyer flask.
+2. Pipet 25.0 mL of 0.5 M HCl into the flask and swirl gently until bubbling stops.
+3. Heat the solution gently on a hot plate for 5 minutes to expel dissolved CO2, then cool to
+room temperature.
+4. Add 3 drops of phenolphthalein indicator and titrate the excess acid with standardized 0.1 M
+NaOH until a faint pink color persists.
+5. Record the volume of NaOH used and discard the solution.

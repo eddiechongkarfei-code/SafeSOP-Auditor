@@ -1,0 +1,12 @@
+Preparation of Iron(II) Ammonium Sulfate Hexahydrate Standard
+Solution
+SOP_23 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Analytical_Chemistry_Labs
+Procedure
+1. Weigh 0.702 g of iron(II) ammonium sulfate hexahydrate on an analytical balance and transfer
+to a 100 mL beaker.
+2. Add 30 mL of deionized water and 2 mL of 1 M H2SO4 to prevent hydrolysis and oxidation
+of iron(II).
+3. Stir with a glass rod until completely dissolved, then transfer quantitatively to a 1000 mL
+volumetric flask.
+4. Dilute to the mark with deionized water, stopper, and invert 15 times to mix.
+5. Store the solution in a labeled plastic bottle for colorimetric calibration.

@@ -1,0 +1,12 @@
+Drying Tetrahydrofuran (THF) Over Metallic Sodium and Ben-
+zophenone Still
+SOP_39 | Source: https://ehs.wsu.edu/laboratory-safety/solvent-stills/
+Procedure
+1. Pour 500 mL of reagent-grade THF from an old, half-empty bottle into a 1 L round-bottom
+flask.
+2. Cut 5.0 g of metallic sodium (Na) into small cubes on a paper towel and drop them into the
+THF along with 3.0 g of benzophenone.
+3. Heat the still at reflux overnight until a deep purple ketyl color develops.
+4. Collect dry THF as needed from the distillation head.
+5. When finished, cool the still and quench the residual sodium metal by pouring water directly
+into the flask.

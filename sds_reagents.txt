@@ -1,0 +1,240 @@
+# Reagents bundled with SafeSOP (one per line). Add your course's reagents, then run:
+#   python safesop_sds.py --build
+sodium hydroxide
+potassium hydroxide
+ammonia
+hydrochloric acid
+sulfuric acid
+nitric acid
+hydrofluoric acid
+glacial acetic acid
+phosphoric acid
+oxalic acid
+hydrogen peroxide
+potassium permanganate
+potassium dichromate
+potassium iodate
+ethanol
+methanol
+isopropanol
+isopentyl alcohol
+isopentyl acetate
+benzyl alcohol
+acetone
+acetonitrile
+petroleum ether
+hexane
+cyclohexane
+toluene
+ethylbenzene
+ethyl acetate
+diethyl ether
+tetrahydrofuran
+dimethylformamide
+dichloromethane
+chloroform
+carbon tetrachloride
+benzene
+naphthalene
+acetanilide
+benzoic acid
+vanillin
+glutaric acid
+caffeine
+cinnamaldehyde
+eugenol
+urea
+diphenylamine
+phenolphthalein
+methylene blue
+eriochrome black t
+sodium thiosulfate
+potassium iodide
+sodium hydrogen carbonate
+sodium carbonate
+calcium carbonate
+calcium chloride
+ammonium chloride
+magnesium sulfate
+anhydrous sodium sulfate
+sodium chloride
+sodium acetate
+sodium fluoride
+potassium hydrogen phthalate
+ascorbic acid
+starch
+alumina
+activated carbon
+formaldehyde
+hydrazine
+sodium borohydride
+lithium aluminium hydride
+acetylene
+nickel nitrate
+cobalt nitrate
+copper sulfate
+silver nitrate
+lead nitrate
+mercury
+sodium cyanide
+ammonium nitrate
+potassium chlorate
+iodine
+bromine
+phenol
+acrylamide
+hydrogen
+sodium
+edetate disodium
+methyl red
+silica gel
+water
+potassium chloride
+magnesium chloride
+zinc chloride
+zinc sulfate
+iron(III) chloride
+iron(II) sulfate
+ammonium sulfate
+sodium phosphate
+potassium dihydrogen phosphate
+disodium hydrogen phosphate
+sodium tetraborate
+boric acid
+citric acid
+salicylic acid
+acetylsalicylic acid
+aniline
+acetic anhydride
+benzaldehyde
+cyclohexanol
+cyclohexene
+1-butanol
+2-butanol
+tert-butanol
+n-heptane
+pentane
+dimethyl sulfoxide
+pyridine
+triethylamine
+sodium hypochlorite
+calcium hydroxide
+barium chloride
+lead(II) nitrate
+copper(II) oxide
+zinc
+magnesium
+potassium thiocyanate
+sodium nitrite
+hydroxylamine hydrochloride
+1,10-phenanthroline
+murexide
+hexamethylenetetramine
+quartz
+potassium bromide
+sodium bromide
+dibenzalacetone
+acetophenone
+benzophenone
+trimyristin
+limonene
+theobromine
+# added after the v3 test report (course handouts)
+aluminium
+aluminium hydroxide
+copper(I) iodide
+sodium bisulfite
+potassium oxalate monohydrate
+iron
+sodium sulfide
+calcium
+sodium citrate
+ammonium acetate
+potassium sodium tartrate
+sodium oxalate
+ammonium thiocyanate
+silver chloride
+barium sulfate
+sodium sulfite
+
+# added in v9 (Chinese names, formulas, indicators, organometallics): run python safesop_sds.py --build with internet
+methyl orange
+xylenol orange
+bromothymol blue
+bromocresol green
+n-butyllithium
+tert-butyllithium
+sec-butyllithium
+sodium hydride
+palladium on carbon
+sodium azide
+thionyl chloride
+benzyl chloride
+benzyl bromide
+bromobenzene
+cyclohexanone
+p-toluenesulfonic acid
+potassium carbonate
+ammonium iron(ii) sulfate
+iron(iii) nitrate
+copper(ii) nitrate
+zinc nitrate
+silver oxide
+potassium
+aluminium nitrate
+magnesium nitrate
+cerium(iii) nitrate
+manganese(ii) nitrate
+chromium(iii) nitrate
+cobalt sulfate
+manganese(ii) sulfate
+iron(ii) chloride
+copper(ii) chloride
+manganese(ii) chloride
+aluminium chloride
+tin(ii) chloride
+ammonium fluoride
+ammonium molybdate
+# added in v10 (organic test set): run python safesop_sds.py --build with internet
+xylene
+pyridinium chlorochromate
+oxalyl chloride
+3-chloroperoxybenzoic acid
+iodomethane
+phosphoryl chloride
+acetyl chloride
+benzoyl chloride
+lithium diisopropylamide
+4-dimethylaminopyridine
+palladium(ii) acetate
+# added in v10 (50 public SOPs blind test)
+potassium periodate
+8-hydroxyquinoline
+4-aminophenol
+2,4-dinitrophenylhydrazine
+picric acid
+sebacoyl chloride
+hexamethylenediamine
+copper
+ferrocene
+acetylferrocene
+manganese dioxide
+aluminium sulfate
+zinc oxide
+cobalt chloride
+nickel chloride
+nickel sulfate
+nickel acetate
+copper nitrate
+lead acetate
+sodium chlorate
+perchloric acid
+sodium perchlorate
+potassium aluminium sulfate
+iron(iii) oxide
+sodium dichromate
+ammonium dichromate
+chromic acid
+potassium chromate
+sodium chromate
+potassium perchlorate

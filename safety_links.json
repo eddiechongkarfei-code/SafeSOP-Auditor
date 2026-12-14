@@ -1,0 +1,146 @@
+{
+  "_readme": "Links shown next to each issue. Topics are checked in order; an issue gets the first two topics whose words appear in its title (or, if none match the title, in its detail or fix) (English 'en' or Chinese 'zh' regular expressions, case ignored). An issue with no match gets the topic named for its category in 'fallback'. 'bilibili' is the search shown in the Chinese interface. To add a link, add an entry to a topic's 'links'. Links checked on 2026-12-11.",
+  "fallback": {"ppe": "ppe", "ventilation": "fume_hood", "waste": "waste", "emergency": "emergency", "sequence": "general"},
+  "topics": [
+    {"id": "pyrophoric",
+     "en": "pyrophoric|butyl ?lithium|\\b[nst]-?buli\\b|organolithium|syringe",
+     "zh": "发火|自燃|丁基锂|注射器",
+     "bilibili": "丁基锂 发火试剂 安全操作",
+     "links": [
+       {"title": "Working with pyrophoric reagents, Ep 1: Getting ready", "title_zh": "发火试剂操作 第 1 集：准备工作", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=3_cBVfYVAC8"},
+       {"title": "Transferring pyrophoric liquids, Ep 2", "title_zh": "发火液体的转移 第 2 集", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=WUHrzcEunNY"},
+       {"title": "Handling pyrophoric and other air/water reactive materials", "title_zh": "发火及遇空气/遇水反应物质的操作指南", "source": "University of Illinois DRS", "kind": "guide", "url": "https://drs.illinois.edu/Page/SafetyLibrary/PyrophoricMaterials"}
+     ]},
+    {"id": "reactive_metal",
+     "en": "water-reactive|reactive metal|sodium hydride|\\bnah\\b|sodium metal|metallic sodium|lithium alumin|lialh4|class d|hydride|potassium metal|put into water|paper towel|grignard|borohydride",
+     "zh": "遇水|活泼金属|金属钠|氢化钠|氢化铝锂|D ?类|格氏|硼氢化钠|氢化物|纸巾",
+     "bilibili": "金属钠 氢化物 淬灭 安全",
+     "links": [
+       {"title": "Working with reactive metals, Ep 3", "title_zh": "活泼金属的操作 第 3 集", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=ozmddj0fIpk"},
+       {"title": "Working with pyrophoric reagents, Ep 1: Getting ready", "title_zh": "发火试剂操作 第 1 集：准备工作（无水无氧）", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=3_cBVfYVAC8"}
+     ]},
+    {"id": "hf",
+     "en": "hydrofluoric|\\bhf\\b|calcium gluconate",
+     "zh": "氢氟酸|葡萄糖酸钙",
+     "bilibili": "氢氟酸 安全 急救 葡萄糖酸钙",
+     "links": [
+       {"title": "Information on hydrofluoric acid", "title_zh": "氢氟酸安全须知", "source": "Stanford EH&S", "kind": "guide", "url": "https://ehs.stanford.edu/reference/information-hydrofluoric-acid"}
+     ]},
+    {"id": "piranha",
+     "en": "piranha|aqua regia",
+     "zh": "食人鱼|王水",
+     "bilibili": "食人鱼溶液 王水 安全",
+     "links": [
+       {"title": "Piranha solutions: hazards, preparation and disposal", "title_zh": "食人鱼溶液：危害、配制与处置", "source": "University of Illinois DRS", "kind": "guide", "url": "https://www.drs.illinois.edu/SafetyLibrary/PiranhaSolutions"}
+     ]},
+    {"id": "peroxide",
+     "en": "peroxide-form|peroxide test|test for peroxides|organic peroxides",
+     "zh": "过氧化物",
+     "bilibili": "乙醚 四氢呋喃 过氧化物 检测",
+     "links": [
+       {"title": "Information on peroxide-forming compounds", "title_zh": "易生成过氧化物的化合物", "source": "Stanford EH&S", "kind": "guide", "url": "https://ehs.stanford.edu/reference/information-peroxide-forming-compounds"},
+       {"title": "Distillation I: simple and fractional distillation", "title_zh": "蒸馏（一）：简单蒸馏与分馏", "source": "MIT Digital Lab Techniques Manual", "kind": "video", "url": "https://www.youtube.com/watch?v=GtuMlWMajtw"}
+     ]},
+    {"id": "mercury",
+     "en": "mercury",
+     "zh": "汞|水银",
+     "bilibili": "水银温度计 破碎 汞 处理",
+     "links": [
+       {"title": "Elemental mercury vapour visualisation", "title_zh": "汞蒸气可视化实验", "source": "Michael B. Blayney (lab safety)", "kind": "video", "url": "https://www.youtube.com/watch?v=lpZF88fqrl8"}
+     ]},
+    {"id": "gas_cylinder",
+     "en": "compressed gas|gas cylinder|cylinder check",
+     "zh": "气瓶|压缩气体",
+     "bilibili": "实验室 气瓶 安全使用",
+     "links": [
+       {"title": "Compressed gas cylinder safety", "title_zh": "压缩气瓶安全", "source": "University of Illinois DRS", "kind": "guide", "url": "https://www.drs.illinois.edu/Page/SafetyLibrary/CompressedGasCylinderSafety"}
+     ]},
+    {"id": "sep_funnel",
+     "en": "separatory|sep funnel|\\bvent(?:ing|ed)?\\b|carbonate wash",
+     "zh": "分液漏斗|放气",
+     "bilibili": "分液漏斗 萃取 放气 操作",
+     "links": [
+       {"title": "Reaction work-up I: extracting, washing and drying (separatory funnel)", "title_zh": "反应后处理（一）：分液漏斗萃取、洗涤与干燥", "source": "MIT Digital Lab Techniques Manual", "kind": "video", "url": "https://www.youtube.com/watch?v=DmvaOb1xb1o"}
+     ]},
+    {"id": "reflux",
+     "en": "reflux|condenser",
+     "zh": "回流|冷凝",
+     "bilibili": "回流装置 搭建 有机化学实验",
+     "links": [
+       {"title": "Refluxing a reaction", "title_zh": "回流操作", "source": "MIT Digital Lab Techniques Manual", "kind": "video", "url": "https://www.youtube.com/watch?v=fHEk2WFgmXQ"}
+     ]},
+    {"id": "distillation",
+     "en": "distil",
+     "zh": "蒸馏",
+     "bilibili": "常压蒸馏 操作 有机化学实验",
+     "links": [
+       {"title": "Distillation I: simple and fractional distillation", "title_zh": "蒸馏（一）：简单蒸馏与分馏", "source": "MIT Digital Lab Techniques Manual", "kind": "video", "url": "https://www.youtube.com/watch?v=GtuMlWMajtw"}
+     ]},
+    {"id": "evaporation",
+     "en": "evaporat|rotavap|rotary evaporator|direct heating|oven",
+     "zh": "蒸发|旋蒸|旋转蒸发|烘箱",
+     "bilibili": "旋转蒸发仪 使用 操作",
+     "links": [
+       {"title": "Reaction work-up II: using the rotavap", "title_zh": "反应后处理（二）：旋转蒸发仪的使用", "source": "MIT Digital Lab Techniques Manual", "kind": "video", "url": "https://www.youtube.com/watch?v=3DQj4dibr78"}
+     ]},
+    {"id": "flame",
+     "en": "open flame|bunsen|flame|flammable|ignit",
+     "zh": "明火|本生灯|酒精灯|易燃|着火|起火",
+     "bilibili": "实验室 易燃溶剂 明火 事故",
+     "links": [
+       {"title": "After the Rainbow (flammable-chemical demonstration accident)", "title_zh": "《彩虹之后》：易燃化学品演示事故", "source": "U.S. Chemical Safety Board (CSB)", "kind": "video", "url": "https://www.youtube.com/watch?v=g6vR0BdRCNY"}
+     ]},
+    {"id": "runaway",
+     "en": "sealed vessel|closed container|pressure|explo|nitration|not cooled|cooling|runaway",
+     "zh": "密闭|压力|爆炸|硝化|冷却|放热",
+     "bilibili": "实验室 爆炸 事故 案例 分析",
+     "links": [
+       {"title": "Texas Tech University chemistry lab explosion (investigation)", "title_zh": "德州理工大学化学实验室爆炸调查", "source": "U.S. Chemical Safety Board (CSB)", "kind": "guide", "url": "https://www.csb.gov/texas-tech-university-chemistry-lab-explosion/"},
+       {"title": "Experimenting with Danger", "title_zh": "《与危险共舞》：高校实验室事故", "source": "U.S. Chemical Safety Board (CSB)", "kind": "video", "url": "https://www.youtube.com/watch?v=ALBWxGik64A"}
+     ]},
+    {"id": "acid",
+     "en": "concentrated acid|acid to water|water to acid|added to concentrated|dilut",
+     "zh": "浓酸|浓硫酸|稀释|加水",
+     "bilibili": "浓硫酸 稀释 正确操作",
+     "links": [
+       {"title": "Splash Zone", "title_zh": "飞溅区（溅出防护）", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=5TqQT9Pfh_Q"},
+       {"title": "How to use the emergency eyewash and safety shower", "title_zh": "洗眼器和紧急喷淋的使用", "source": "USC EH&S", "kind": "video", "url": "https://www.youtube.com/watch?v=sDyuawT46Z8"}
+     ]},
+    {"id": "waste",
+     "en": "waste|sink|drain|general bin|disposal|cyanide|azide|tollens",
+     "zh": "废液|废物|废弃|水槽|下水道|垃圾|氰|叠氮|银氨",
+     "bilibili": "实验室 化学废液 分类 收集",
+     "links": [
+       {"title": "Chemical waste management (segregating halogenated solvents, acids, oxidisers)", "title_zh": "化学废弃物管理（卤代溶剂、酸、氧化剂分开收集）", "source": "University of Nevada, Reno EH&S", "kind": "guide", "url": "https://www.unr.edu/ehs/policies-manuals/chemical-hygiene-plan/chapter-20"}
+     ]},
+    {"id": "fume_hood",
+     "en": "fume hood|ventilation|gives off|vapou?r|dust|fumes",
+     "zh": "通风橱|通风|气体|粉尘|蒸气",
+     "bilibili": "通风橱 正确使用",
+     "links": [
+       {"title": "Proper use of a fume hood", "title_zh": "通风橱的正确使用", "source": "UC Berkeley EH&S", "kind": "video", "url": "https://www.youtube.com/watch?v=A4AHxLnByts"}
+     ]},
+    {"id": "emergency",
+     "en": "emergency|eyewash|eye wash|safety shower|first aid|extinguisher|spill",
+     "zh": "应急|紧急|洗眼|喷淋|急救|灭火|泄漏",
+     "bilibili": "洗眼器 紧急喷淋 使用",
+     "links": [
+       {"title": "How to use the emergency eyewash and safety shower", "title_zh": "洗眼器和紧急喷淋的使用", "source": "USC EH&S", "kind": "video", "url": "https://www.youtube.com/watch?v=sDyuawT46Z8"}
+     ]},
+    {"id": "ppe",
+     "en": "eye protection|goggles|gloves|lab coat|face shield|uv eye|\\bppe\\b",
+     "zh": "护目镜|眼睛防护|手套|实验服|面罩|防护",
+     "bilibili": "实验室 个人防护 护目镜 手套",
+     "links": [
+       {"title": "Outfit for Safety", "title_zh": "实验室安全着装", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=RXmG8mjUviI"},
+       {"title": "Why I wear a lab coat", "title_zh": "为什么要穿实验服", "source": "UC San Diego Chemistry", "kind": "video", "url": "https://www.youtube.com/watch?v=a6DrCdjedas"}
+     ]},
+    {"id": "general",
+     "en": "$^",
+     "zh": "$^",
+     "bilibili": "高校 化学实验室 安全 教育",
+     "links": [
+       {"title": "Experimenting with Danger", "title_zh": "《与危险共舞》：高校实验室事故", "source": "U.S. Chemical Safety Board (CSB)", "kind": "video", "url": "https://www.youtube.com/watch?v=ALBWxGik64A"}
+     ]}
+  ]
+}

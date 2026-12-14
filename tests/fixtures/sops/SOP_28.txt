@@ -1,0 +1,13 @@
+Acid-Catalyzed Dehydration of Cyclohexanol to Cyclohexene
+SOP_28 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Place 10.0 mL of cyclohexanol and 3.0 mL of 85% phosphoric acid (H3PO4) into a 50 mL
+round-bottom flask with a stir bar.
+2. Assemble a fractional distillation apparatus with the receiving flask immersed in an ice-water
+bath.
+3. Heat the flask gently so that the vapor temperature stays below 90 C and collect the cyclohexene-
+water distillate.
+4. Transfer the distillate to a separatory funnel, wash with 10 mL of saturated NaCl solution,
+and drain the lower aqueous layer.
+5. Dry the crude cyclohexene over anhydrous CaCl2, decant into a clean vial, and leave the
+remaining pot residue in the sink.

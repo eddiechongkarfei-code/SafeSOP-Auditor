@@ -1,0 +1,9 @@
+Crossed Aldol Condensation of Benzaldehyde and Acetone
+SOP_30 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Mix 2.5 mL of benzaldehyde and 0.9 mL of acetone in a 125 mL Erlenmeyer flask.
+2. Add 25 mL of 10% aqueous NaOH and 20 mL of 95% EtOH, then swirl vigorously at room
+temperature for 30 minutes.
+3. Collect the yellow dibenzalacetone precipitate by vacuum filtration using a Buchner funnel.
+4. Wash the solid thoroughly with cold water to remove residual NaOH.
+5. Recrystallize the crude product from hot 95% EtOH and dry on filter paper.

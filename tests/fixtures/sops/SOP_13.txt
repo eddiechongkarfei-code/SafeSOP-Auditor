@@ -1,0 +1,12 @@
+Reaction of Copper Metal with Concentrated Nitric Acid
+SOP_13 | Source: https://www.cerritos.edu/chemistry/chem_111/lab_manual.htm
+Procedure
+1. Weigh 0.50 g of copper wire into a clean 250 mL beaker.
+2. Slowly add 5.0 mL of concentrated HNO3 to the copper and swirl gently until the metal
+completely dissolves and brown NO2 fumes subside.
+3. Add 100 mL of distilled water, then slowly add 30 mL of 6 M NaOH to precipitate copper(II)
+hydroxide.
+4. Heat the beaker on a hot plate until the blue precipitate turns black copper(II) oxide, filter,
+and redissolve in 15 mL of 3 M H2SO4.
+5. Add 1.0 g of zinc dust to reduce the copper(II) ions back to metallic copper, decant the liquid,
+and dry the recovered copper.

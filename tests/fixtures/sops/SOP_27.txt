@@ -1,0 +1,12 @@
+Bromination of Acetanilide with Elemental Bromine in Glacial Acetic
+Acid
+SOP_27 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Dissolve 2.0 g of acetanilide in 8 mL of glacial acetic acid in a 125 mL Erlenmeyer flask.
+2. Add 0.8 mL of liquid bromine (Br2) dissolved in 4 mL of glacial acetic acid dropwise to the
+stirred solution.
+3. Stir at room temperature for 15 minutes until an orange-red precipitate forms.
+4. Pour the mixture into 50 mL of cold water and add 10% aqueous NaHSO3 dropwise until the
+orange bromine color disappears.
+5. Collect the crude 4-bromoacetanilide by vacuum filtration, recrystallize from hot EtOH, and
+discard the filtrate.

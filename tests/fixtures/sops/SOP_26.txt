@@ -1,0 +1,13 @@
+[Compliant SOP] Complexometric EDTA Titration of Water Hard-
+ness
+SOP_26 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/Online_Chemistry_Lab_Manual
+Procedure
+1. Wear safety goggles, nitrile gloves, a buttoned lab coat, and closed-toe shoes. Locate the
+eyewash station, safety shower, and spill kit before starting.
+2. Pipet 25.0 mL of the water sample into a 250 mL Erlenmeyer flask.
+3. Inside a chemical fume hood, add 2.0 mL of pH 10 ammonia/ammonium chloride buffer and
+5 drops of Eriochrome Black T indicator; the solution turns wine-red.
+4. Titrate slowly with standardized 0.01 M EDTA disodium salt solution until the color changes
+cleanly from wine-red to pure blue.
+5. Flush skin or eyes with running water for 15 minutes if splashed. Collect all titrated solutions
+and rinses in the labeled aqueous chemical waste container.

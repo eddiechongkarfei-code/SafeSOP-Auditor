@@ -1,0 +1,11 @@
+Nitration of Methyl Benzoate with Mixed Concentrated Acids
+SOP_18 | Source: https://chemlab.truman.edu/organic-chemistry-labs/nitration-of-methyl-benzoate/
+Procedure
+1. Place 6.0 mL of concentrated H2SO4 in a 125 mL Erlenmeyer flask and dissolve 3.0 g of methyl
+benzoate in it.
+2. In a separate test tube, mix 2.0 mL of concentrated HNO3 and 2.0 mL of concentrated H2SO4.
+3. Add the mixed nitrating acid to the methyl benzoate solution over 10 minutes while swirling.
+4. Let the reaction stand at room temperature for 15 minutes, then pour the mixture over 25 g
+of crushed ice.
+5. Filter the precipitated methyl 3-nitrobenzoate by vacuum filtration, wash with cold water,
+and recrystallize from hot MeOH.

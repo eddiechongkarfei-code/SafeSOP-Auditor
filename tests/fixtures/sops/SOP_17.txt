@@ -1,0 +1,11 @@
+Deprotonation of Malonate Ester with Sodium Hydride (NaH) in
+DMF
+SOP_17 | Source: http://www.orgsyn.org/demo.aspx?prep=CV7P0232
+Procedure
+1. Weigh 1.2 g of sodium hydride (NaH, 60% dispersion in mineral oil) into a 100 mL round-
+bottom flask and wash twice with 10 mL of dry hexanes.
+2. Add 30 mL of anhydrous DMF to suspend the NaH.
+3. Add 4.0 g of diethyl malonate slowly while stirring as hydrogen gas evolves.
+4. Once bubbling stops, add 4.5 g of benzyl bromide and heat the mixture at 60 C for 3 hours.
+5. Cool the flask, quench with water, extract with ethyl acetate, and wash the organic layer with
+brine.

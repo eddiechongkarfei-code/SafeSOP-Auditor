@@ -1,0 +1,345 @@
+﻿SafeSOP Auditor 测试说明（v13，2026-12-12）
+=================================================
+
+v13 新增（2026-12-12，根据 116 份样本测试报告的 P0～P2 修改）：
+  · P0 解析：Procedure 下单独的 “Equipment” 小标题、带冒号的 “Materials and Equipment:” 后面没有编号的步骤，以前被当成仪器清单，
+    导致 “No procedure steps were found”，现在能识别为步骤（WEB_14/37/38/09 这一类）。
+  · P0 叙述型 SOP：只有 2～3 个长段落的，按句子拆成步骤（编号保留为 1.1、1.2…）；正文后面跟一个短的 Notes 编号列表时，
+    以前只剩 Notes 两条，现在正文才是步骤。中文按“。”分句。
+  · P0 别名：单写 “dichromate”、重铬酸铵、铬酸、铬酸钾都会触发六价铬规则；2,4-二硝基苯肼写成 “2,4-dinitrophenyl hydrazine”、
+    带不换行连字符或 “2, 4-” 也能识别。SOP_36 走 AI 路径时，即使 AI 保留 “1 M HCl 淬灭”，修订稿也会改掉。
+  · P1 中文：给 AI 一份术语表（本报告的化学品 + 常用安全术语），并纠正已知误译（氟化氯 (HF)→氢氟酸，琉璃蚀刻→玻璃刻蚀，
+    日性性毒性→急性毒性）；“开始之前/开始前”“危险性/危害”和英文小标题合并成标准五节；标题只保留一个“（建议修订稿）”；
+    AI 漏掉的步骤自动补回（不再 11→15 跳号）；长文档翻译分批并行。
+  · P2：AI 回复带代码块、尾逗号或被截断时也能读，不再退回规则检查；SOP_19 的 HF 玻璃器皿只报一条（覆盖第 1、4 步）；
+    过滤 Determine/medium/tetrahedral/hydrate/phenols 这类噪音词；KClO3、KAl(SO4)2 能查到对应名称。
+  · 仍需联网运行一次 python safesop_sds.py --build（silver oxide、iron(III) oxide、明矾等已加入清单）。
+  新增 tests\test_report_v13.py（68 条）。
+
+v12 新增（2026-12-12，根据《SafeSOP Auditor v11 实测报告》V11-01～11 修改）：
+  · V11-01/02 整本手册：超过 6 万字符（或较长且含多个实验）的文件不再直接拒收，按“Experiment 3 / Lab 5 / 实验三”标题自动拆分，
+    界面列出所有实验，点选一个就只审核这一个（目录页、“cont'd/续”页会自动并入，不会被当成实验）。
+  · V11-03 步骤编号支持到 999，第 100 步不再并入第 99 步；编号跳号（如 2→4）会给出提示。
+  · V11-04 AI 分段失败的步骤，在网页、Word、Markdown 里都会标“AI 未复核，仅规则检查”。
+  · V11-05 中文叠氮 SOP 在没有 AI 时也能改写：不锈钢/钢制/金属药匙→塑料或陶瓷药匙；加盐酸、用盐酸淬灭→不得加酸；
+    倒入卤代溶剂废液桶或水槽→叠氮化钠专用废液桶（问题定位到真正倒废液的那一步）。英文同样处理。
+    规则能识别但改写不了的高风险步骤，会标“本步骤未改写，仍有高风险问题”。中文模式没有 AI 时，修订稿的章节标题也是中文。
+  · V11-08 test_links.py 在 Windows 上不再需要手建 C:\tmp。
+  · V11-09 CSB 链接复查可以打开（当时的 500 是对方服务器临时错误），保留。
+  · V11-11 Ni(NO3)2·6H2O 这类化学式/水合物（包括全小写）能查到 SDS。
+  · 顺带修复：同一危害条目里的不同盐（氯化镍和硝酸镍、高氯酸和氯酸钾、乙酸铅和硝酸铅）以前会显示成同一份 SDS，现在各查各的。
+  · V11-06/07 sds_data.json 需要联网重建：请在有网的电脑上运行一次 python safesop_sds.py --build，再把新的 sds_data.json 打进包里。
+  新增 tests\test_report_v12.py（62 条）。
+
+v11 新增（2026-12-11，根据《SafeSOP Auditor v6 验收评测报告（70 份本地样本）》和 v10 复查的小问题修改）：
+  一、报告 P0
+    · 已经写了“严禁倾倒至下水道”的句子不再被改成“严禁倾倒至标注的废液桶”（英文 “Never pour … down the sink” 也一样）。
+    · AI 把叠氮/含氰废液归到“卤代有机溶剂废液”或“酸性废液”时，自动改成单独的专用废液桶。
+    · “（请在下方状态栏中明确状态）”这类 AI 写给表格的话会被删掉。
+  二、报告 P1（v10 已修：中文漏译、(safety-reviewed)、Word 跳号和表格跨页、Gemini JSON 模式），这次复测仍通过。
+  三、报告 P2
+    · 格氏反应无水无氧保护升为高风险，AI 不能再删掉（SOP_12）。
+    · 同一问题不再重复报：分液漏斗放气、“没有废液处理”、应急信息（SOP_27、ORG_03、ANA_06）。
+    · 只用食盐/糖/水的低危实验：AI 不能把规则的等级调高，AI 自己加的问题最多“中”（SOP_02）；
+      规则判定为规范的 SOP，AI 只有高风险问题才显示（SOP_06）。
+    · 改写错词：Venture the separatory funnel → Vent；“at a state temperature” → [由指导教师补充]。
+    · HF 实验里装样品的所有玻璃器皿都改为 PFA/聚丙烯，包括第 4 步的容量瓶（SOP_19）。
+    · 化学品：FeCl3 与 iron(III) chloride、MnO2 与 manganese dioxide 合并；ferrocene/acetylferrocene 拆成两种；
+      “disodium salt”“chemical agents”“aluminum salts”“borosilicate” 不再算化学品；
+      2-methylbenzoic acid、dibenzalacetone、4-bromoacetanilide 这类名字里含另一个名字的化学品不再被漏掉。
+    · SDS：iron(II) ammonium sulfate hexahydrate 按 ammonium iron(II) sulfate 查；ferrocene、acetylferrocene、manganese dioxide
+      等加入 sds_reagents.txt。请在有网的电脑上运行一次 python safesop_sds.py --build。
+  四、v10 复查的小问题
+    · “向沸腾的溶液中直接加入活性炭”（以及往沸腾液体里加沸石）会报出并改写为“先移开热源，稍冷后分批加入”。
+    · 换行的标题补全：SOP_12/19/22/23/27/36/37/40 和 SOP_06 的标题不再被截断。
+  新增 tests\test_report_v11.py（49 条）。
+
+v10 新增（2026-12-11，根据《v7 技术人员修改清单》FIX-01～08 和《v6 50 份公开 SOP 盲测验收报告》修改）：
+  一、技术清单 FIX-01～08
+    · FIX-01 有金属钠、氢化物、丁基锂、LDA 时，不再同时建议“用 CO2 灭火”（改为 D 类灭火器 / 干沙），AI 的建议也一样处理。
+    · FIX-02 新增高危规则：过期乙醚/mCPBA 用金属药匙或刮干渣；Swern 氧化（草酰氯+DMSO）产 CO、须 -78 ℃ 慢滴；
+      芳胺重氮化不在 0–5 ℃；酰氯残液拧紧瓶盖存放；碘甲烷（MeI）归卤代废液并标剧毒/致癌；过氧化物场景的防护和应急定为高风险。
+    · FIX-03 AI 修订稿必须有“危害 / 开始前 / 步骤 / 废弃物处理 / 应急处理”五个章节；AI 漏掉的章节从规则版补上（中文报告会先翻译），
+      AI 放到最后一步的“戴护目镜”“开始前阅读 SDS”移回“开始前”。
+    · FIX-04 AI 写给开发者的话（“Remove this finding…”）不再显示；规则文案不再出现“Tell students…”；
+      “请注明温度”这类给作者的话在修订稿里改为“[由指导教师补充：…]”。
+    · FIX-05 修订稿里的危险原话会被替换：on the open bench、without boiling chips、nearly to dryness、with a metal spatula。
+    · FIX-06 桌面窗口按鼠标侧键“后退”或 Alt+← 不会再回到“Loading the model…”。
+    · FIX-07 认识 Et3N、LDA、DMAP、mCPBA、MeI、POCl3、PCC、Pd(OAc)2、二甲苯等；“OAc”不再被截出来；Celite 按混合物处理。
+    · FIX-08 “反应放出氢气”不再被当成“使用氢气钢瓶”；“hot plate set to 80 C”不再报“没写温度”。
+  二、50 份公开 SOP 盲测报告
+    · Procedure 下面先有 Materials / Safety 子标题、再有 Part A/B/C 的讲义（LibreTexts 常见格式）能读出全部步骤（之前 24% 直接报错）；
+      “Experimentals”算作步骤标题；“一小段试剂清单 + 段落式步骤”按句子拆步；文件开头的 Source:/URL/Difficulty 行不会进步骤或标题。
+    · 新增专属高危规则：浓硝酸+铜/黄铜放 NO2、2,4-DNPH/苦味酸干态爆炸、丙烯酰胺神经毒、叠氮化钠专用废液桶、
+      Cr(VI) 致癌（专用废液+通风橱）、苯胺经皮吸收、苯酚急救需 PEG-300/400、酰氯遇水放 HCl、加热氯酸钾；
+      “remove your gloves / glove box”不再被当成已经戴手套。
+    · Gemini 请求使用 JSON 模式并放宽回复长度（长讲义解析失败的主要原因），不支持 JSON 模式的服务会自动改用普通模式。
+    · 中文报告：AI 留下的英文步骤会再翻译一次，翻译不了会提示；标题不再残留 (safety-reviewed)；重复的中英括号去掉。
+    · Word 导出：新增条目不占步骤编号（不再出现两个“1.”）；所有表格行不跨页拆开，表头每页重复。
+    · NER 噪声：在换行和整串大写（IN THE FUME HOOD）处截断；ones、moles、acids、halide 等不再算化学品；
+      p-amino-phenol / t-butanol / 1,2-ethanedioic acid / HC2H3O2 和标准名合并。
+    · 启动时完全不连 Hugging Face（Mac 的 start.command 也一样），不会遇到 429 限流。
+  sds_reagents.txt 又加了二十多种试剂：请在有网的电脑上运行一次 python safesop_sds.py --build。
+  新增 tests\test_report_v10.py（118 条），测试用的 SOP 在 tests\fixtures\web。
+  注意：两份报告里的原始测试文件（org_xx、WEB_xx）不在这个包里，测试用例是按报告描述重写的；
+  请测试的同学用原文件再跑一遍，把结果发给 Eddie。
+
+
+v9 新增（2026-12-11，根据《v7 验收报告》V7-01～V7-15 和《v7 改进建议与实施方案》修改）：
+  一、外源 SOP 读得对（验收报告 P0/P1）
+    · 多级编号（4.1/4.2）：工业 SOP、ISO 文件能正确拆出步骤，“1. Purpose / 5. Sampling”这类当作章节；
+      “2.5 g NaCl”不会被当成第 2.5 步。（V7-01）
+    · Word 表格里的步骤（Step / Operation / Notes）：表头不再混进第 1 步，备注放在对应步骤后面的括号里。（V7-03）
+    · 全角编号（１．/（2））、“4 Heat …”这种不带句点的编号、句中图注（Figure 2.3. …）都能处理。（V7-11）
+  二、中文 SOP 没有 AI key 也能查（V7-02、V7-09）
+    · 新增 234 个常见试剂的中文名对照（safesop_names.py），中文名直接对应到英文规则和 SDS；
+    · 中文的防护、通风、废液、应急说法也算数（护目镜、通风橱、废液桶、洗眼器……），
+      明火、倒入水槽、水加入浓酸、分液漏斗不放气等中文写法也能查出来；
+    · 中文标题能取对，不会再把“苯胺 5.0 mL，冰醋酸 7.5 mL…”当成标题；
+    · 中文 SOP 会显示警告：规则检查只覆盖常见试剂和常见说法，结论是英文的，完整中文审核需要 AI。
+  三、化学品和 SDS（V7-04～V7-08、V7-10、V7-12）
+    · 认识化学式和水合物：Ni(NO3)2·6H2O、Fe(NO3)3·9H2O、CuSO4·5H2O 等；
+    · 名称归一化：sodium metal → sodium，copper(II) sulfate pentahydrate → copper sulfate；
+    · 甲基橙不再显示成甲基红（各指示剂分开）；
+    · 查不到 SDS 时分清三种原因：离线库没有 / 连不上 PubChem / PubChem 没有这个名字，并提示加入离线库的命令；
+    · 凡士林、托伦试剂、食人鱼溶液、王水按混合物处理（给 CAS 或供应商链接）；
+    · NiFe、Electrochemical、Cool、carbon 这类噪声不再当成化学品；表格里不再出现 None（显示 –）。
+  四、改进建议 P0：报告不夸大审核范围
+    · 长 SOP 分段送 AI（每段约 6000 字符），总览里有“审核覆盖范围”：规则检查了哪些步、AI 复核了哪些步；
+      某一段 AI 失败时，那几步明确标“AI 未复核，只有规则检查结果”，规则发现的问题保留。
+    · 每条问题下面有“原文依据”（该步骤的原句），点“在步骤中查看”会跳到步骤并高亮原句；
+      每条问题标明来源：规则检查 / 规则检查·AI 复核 / AI 补充。
+    · “安全版 SOP”改名“建议修订稿”；修改过的步骤下面显示原文；页面、Word（每页页脚）、Markdown 都标注
+      “需由实验室负责人复核；不是安全批准”。
+    · AI 数据告知：输入框右下角显示当前模式。第一次用 AI 复核前会说明发送什么、发到哪里，
+      可以选“仅本地检查”（什么都不发送）。文件名不会发送；API key 不会出现在报告、导出或错误信息里。
+  五、改进建议 P1
+    · 审核前可以点“预览提取的文本”：看读到了多少字、几页、拆出哪些步骤，哪些页读不到文字（扫描页）。
+    · 扫描版 PDF 的提示说明怎么把文字取出来（截图工具“文本操作”、手机 Microsoft Lens）。还没有内置 OCR。
+  六、独立验证工具（tests\validation\）
+    · 标注说明.md + labels_template.csv + evaluate.py：请安全员/老师独立标注一批新 SOP，
+      运行后得到五个方面的召回率、精确率和每一条漏掉的高风险危害。标注要由懂实验安全的人做，不能用开发时用过的 SOP。
+  七、离线 SDS 要补一次：sds_reagents.txt 加了 38 种新试剂（甲基橙、丁基锂、硝酸铁等）。
+    在有网的电脑上运行一次：  python safesop_sds.py --build    （只下载缺的，约 5 分钟）然后把新的 sds_data.json 发给大家。
+  新增 tests\test_report_v9.py（80 条）。
+
+
+v8 新增（2026-12-11）：
+  每个问题下方新增“相关视频与资料”：
+    · 英文界面：操作教程和安全视频（MIT 实验技术视频、美国化学安全委员会 CSB 事故视频、
+      UCSD / UC Berkeley / USC 安全视频），以及斯坦福、伊利诺伊等大学 EHS 的安全指南。
+    · 中文界面：先给“在 B 站搜索相关视频”（YouTube 在国内打不开），下面保留英文原版链接。
+      B 站链接是搜索结果，不是固定某个视频。
+  链接都存在 safety_links.json 里，共 19 个主题（分液漏斗、回流、蒸馏、发火试剂、HF、废液……）。
+    想加链接：直接编辑 safety_links.json，不用改代码。文件写坏了也不会报错，只是不显示链接。
+  所有链接 2026-12-11 检查过能打开。离线时链接打不开，审核本身不受影响。
+  新增 tests\test_links.py（13 条；40 份测试 SOP 的 257 个问题都有链接）。
+
+
+v7 新增（2026-12-11）：
+  基础模型 DistilBERT 直接打包在 base_model 文件夹里，启动不再连 Hugging Face。
+  修复：在连不上 huggingface.co 的电脑上（例如在中国，或比赛现场没网）打开报错
+  "SafeSOP Auditor could not start ... couldn't connect to 'https://huggingface.co'"。
+  审核规则、界面和 v6 一样。压缩包因此变大（约 250 MB）。
+
+v6 新增（2026-12-10，根据组员 40 份 SOP 测试报告修改）：
+  不依赖 AI 的高危硬规则（Gemini 503 退回规则检查时也能查出）：
+    · 发火试剂 n-BuLi / t-BuLi：无惰性气体保护、用塑料注射器、直接倒水淬灭、用水冲洗注射器（SOP_15、34）
+    · NaH、金属钠、LiAlH4：直接加水淬灭、纸巾上切钠、缺 Class D 灭火器或干沙（SOP_14、17、39）
+    · 食人鱼洗液、王水：加料顺序写反、残留丙酮/异丙醇、拧紧瓶盖保存（SOP_16、38）
+    · HF 用玻璃器皿、缺葡萄糖酸钙凝胶（SOP_19）；含氰废液倒进酸废液桶（SOP_37）
+    · NaN3：不锈钢药匙、和 DCM 一起用、遇酸生成叠氮酸（SOP_36）；硝化反应没有冰浴（SOP_18）
+    · Pd/C 抽干、扔普通垃圾桶（SOP_20）；Tollens 试剂存放（SOP_40）；旧瓶 THF 蒸馏前没测过氧化物（SOP_39）
+    · 碳酸氢钠洗涤要放气（SOP_33）、NaBH4 一次性加入（SOP_29）、SOCl2 残留用水冲洗（SOP_35）、
+      格氏反应无干燥/惰性保护（SOP_12）、硅胶粉尘（SOP_31）、紫外灯护眼（SOP_21）
+  安全版 SOP 不再前后矛盾：危险原句直接改写并标 [修改]（倒水槽、本生灯、塑料注射器、拧紧瓶盖、玻璃烧杯、
+    直接倒水、纸巾、不锈钢药匙、抽干等）；AI 生成的安全版也会做同样的检查（中英文都查），AI 写反加料顺序会被纠正。
+  化学品识别：补全 n-BuLi、t-BuLi、NaH、Pd/C、NaN3、SOCl2、苯甲醛、1-丁醇、对甲苯磺酸等；
+    修好 copper(II)、chromium(VI)、sodium (Na) 这类括号被截断；去掉 stones/stirred/metal 等噪声；全称和缩写合并为一种。
+  误报：识别 "120 C""below 90 C""-78 C" 这种不带 ° 的温度；纯食盐等低危实验不再报手套/废液/应急；
+    0.1 M 稀酸滴定不再报通风橱；规范 SOP（05、06、25、26）为 0 个问题。
+  Gemini 503：自动重试 2 次，单次等待从 300 秒缩短到 120 秒；提示词要求 AI 不要报 SOP 已经写明的内容。
+  跨两行的标题能完整读出（不再出现 "...(t-" 这种截断的文件名）。
+  新增 tests\test_report_v6.py（39 条，直接用 40 份 SOP 原文做测试）。
+
+v5 新增（2026-12-10）：
+  - 中英文切换：右上角 EN / 中文 按钮，界面马上切换并记住选择。
+    选中文后审核，报告、整份安全版 SOP、步骤译文、Word/Markdown 导出都是中文。
+    中文报告由 AI 生成，需要设置 GEMINI_API_KEY；没有 key 时界面是中文，但报告是英文的规则检查结果（会有提示）。
+  - 结果更稳定：
+    · 调用 AI 时固定随机性（temperature 0），同一份 SOP 每次的审核结果尽量一致；
+    · 规则检查发现的"高"风险问题，AI 不能删除也不能降级（报告里标"来自规则检查"）；
+    · AI 回复格式出错时不再整个崩溃，会退回规则检查结果；
+    · 某种化学品的安全数据这次没查到（没网或超时）时，会明确提示"重新审核一次"，不再悄悄少报问题。
+  - 新增 tests\test_report_v5.py（15 条测试）。
+
+v4 的区别：
+  - 新增 SafeSOP.exe：双击就能用。第一次会自动安装依赖，之后直接打开窗口，不用再敲命令。
+  - 改了 safesop_audit.py（审核规则），新增 tests\test_report_v4.py（16 条回归测试）
+  - 新增 测试材料\SafeSOP test - acid and ether.docx（一份故意埋了安全问题的 SOP）
+  - 新增 install.bat（备用：手动安装依赖）和 launcher_src\（SafeSOP.exe 的源代码）
+  - 新增 start.command：Mac 用的双击启动文件（见第二节 B）
+其他文件和上一版完全一样。
+
+
+一、这一版修了什么
+------------------
+新能发现的问题（以前漏报）：
+  1. 把水倒进浓酸里（以前只认 "add water to concentrated..."，现在 pour / transfer 等写法也能认）
+  2. 分液漏斗写了 "do not vent"（不放气）—— 现在报高风险
+  3. 把钠、钾等遇水剧烈反应的金属放进水里
+  4. 有害废液倒进水槽 / 沾了化学品的滤纸丢进普通垃圾桶（以前只说"没写废物处理"）
+  5. 使用水银温度计
+  6. 高锰酸钾 + 浓盐酸会放出氯气
+  7. 认识了亚硫酸氢钠（sodium bisulfite / metabisulfite）
+
+不再误报 / 描述更准确：
+  8. SOP 里写了 "In case of skin contact, rinse ... 15 minutes" 这类急救说明，不再报"没有应急信息"
+  9. 0.1 M 这种稀酸滴定、只加几滴指示剂，不再报高风险"没有通风橱"（浓酸照样报高风险）
+ 10. "Set up the reflux apparatus"（搭回流装置）不再被当成加热；"第 X 步加热了某某"只列加热时已经在烧瓶里的化学品
+ 11. PDF 里单独一行的图注（如 "Figure 7.1. Oxidation of benzyl alcohol"）不再混进步骤里
+
+
+二、准备工作（第一次用才需要）
+------------------------------
+A. Windows 电脑
+1. 安装 Python 3.10 或以上，安装时勾选 "Add Python to PATH"。
+   （没装的话，双击 SafeSOP.exe 会提示你，并可以直接打开 Python 下载页。）
+2. 解压本压缩包，得到 SafeSOP-Auditor 文件夹（里面的文件要在同一层，不要多套一层文件夹）。
+3. 双击 SafeSOP.exe。第一次会问你要不要安装依赖，点"是"：
+   会弹出一个黑色窗口显示安装进度（torch 约几百 MB，5–15 分钟），装完自动关闭，然后自动打开 SafeSOP 窗口。
+   如果安装失败，黑色窗口会停住，把它截图发给 Eddie。
+   以后每次直接双击 SafeSOP.exe 就行。
+   - 杀毒软件（火绒、Windows Defender）可能会拦截这个新的 exe：选"允许"或"仍要运行"。
+     不放心的话，launcher_src\ 里有它的源代码；也可以继续用 start.bat，效果一样。
+   - 手动安装方式（备用）：双击 install.bat，或在 PowerShell 里运行
+       py -3 -m pip install -r requirements.txt
+4. （可选）设置自己的 Gemini API key，不设也能用，会退回规则检查：
+       setx GEMINI_API_KEY "你的key"
+       setx SAFESOP_LLM_MODEL "gemini-3.5-flash-lite"
+   设完关掉所有 PowerShell 再重开。不要把 key 发到群里或写进代码。
+5. 基础模型（DistilBERT，约 260 MB）已经放在 base_model 文件夹里，启动不需要联网，"Loading the model…" 一般十几秒就过去。
+   base_model 文件夹不要删，也不要挪走，它要和 app.py 在同一层。
+
+B. Mac 电脑
+1. 从 python.org 安装 Python 3.10 或以上（选 "macOS 64-bit universal2 installer"）。
+   Mac 自带的 python3 一般是 3.9，不够新；用 Homebrew 装的 Python 也可以。
+2. 解压压缩包，得到 SafeSOP-Auditor 文件夹。
+3. 双击 start.command。会打开一个"终端"窗口：
+   - 第一次运行会在文件夹里建一个 .venv（独立的 Python 环境），并自动安装依赖（约几百 MB，5–15 分钟）；
+   - 装完自动打开 SafeSOP 窗口；如果窗口组件装不上，会自动用浏览器打开 http://127.0.0.1:8000 ，功能一样。
+   - 关掉这个终端窗口，SafeSOP 就会停止，测试时别关它。
+4. 第一次双击时 Mac 可能提示"无法打开，因为它来自身份不明的开发者"：
+   在访达里按住 control 点 start.command -> 选"打开" -> 再点"打开"。只需要做一次。
+   如果提示"没有权限"：打开"终端"，输入 chmod +x ，加一个空格，把 start.command 拖进终端窗口，按回车，再双击。
+5. Gemini key（可选）：打开"终端"，运行下面两行（换成你的 key），然后重新双击 start.command：
+       echo 'export GEMINI_API_KEY="你的key"' >> ~/.zprofile
+       echo 'export SAFESOP_LLM_MODEL="gemini-3.5-flash-lite"' >> ~/.zprofile
+
+C. 手动启动（任何系统都行，包括 Linux）
+       python3 -m pip install -r requirements.txt
+       python3 desktop.py        （独立窗口）
+       python3 app.py            （或者用浏览器打开 http://127.0.0.1:8000）
+
+
+三、自动测试（2 分钟，先跑这个）
+--------------------------------
+Windows：在 SafeSOP-Auditor 文件夹里的 PowerShell 运行下面四行。
+Mac：在终端里先 cd 到 SafeSOP-Auditor 文件夹，把 python 换成 .venv/bin/python，反斜杠 \ 换成 / 。
+       python tests\test_report_v4.py
+       python tests\test_report_v3.py
+       python tests\test_report_v2.py
+       python tests\test_sds.py
+       python tests\test_report_v5.py
+       python tests\test_report_v6.py
+       python tests\test_links.py
+       python tests\test_report_v9.py
+       python tests\test_report_v10.py
+       python tests\test_report_v11.py
+       python tests\test_report_v12.py
+       python tests\test_report_v13.py
+预期结果：分别显示 16/16、14/14、18/18、33/33、15/15、39/39、13/13、80/80、118/118、49/49、62/62、68/68 passed。
+有 FAIL 的话，把整段输出截图发群里。
+
+（可选）用你自己的课程讲义批量检查：
+       python tests\corpus_check.py "C:\放讲义PDF的文件夹"
+最后一行应显示 All checks passed。
+
+
+四、手动测试清单（每人至少做完，做完一项打一个勾）
+------------------------------------------------
+[ ] 1. 双击 SafeSOP.exe（Mac：start.command）能打开窗口，看到 "Loading the model…" 后进入界面
+[ ] 2. 点欢迎页的两个示例，各跑一次，能出报告
+[ ] 3. 粘贴一份真实的课程实验步骤或 SOP（英文）
+[ ] 4. 上传一个 .docx 和一个 .pdf
+        .docx 请用：测试材料\SafeSOP test - acid and ether.docx
+        .pdf 用你自己的任意一份课程讲义
+[ ] 5. 在 Safe SOP 页导出 Word，打开看看格式
+[ ] 6. 关掉 Wi-Fi 再审核一次，报告右上角应显示 "Rule-based check"
+
+[ ] 7. 点右上角"中文"，界面变成中文；刷新页面后仍是中文
+[ ] 8. 设置了 Gemini key 的同学：用中文审核同一份 SOP，看报告、安全版 SOP、导出的 Word 是否都是中文、有没有翻错数量或条件
+[ ] 9. 同一份 SOP 连续审核 3 次，记下每次问题数量是否一样（有差别请截图）
+[ ] 12. 上传一份多级编号（4.1/4.2）的 SOP、一份步骤写在 Word 表格里的 SOP、一份中文 SOP（不设 key），
+        看步骤拆得对不对、化学品和问题是否合理（tests\fixtures\external 里有示例）。
+[ ] 13. 点问题下面的“在步骤中查看”，确认跳到对应步骤并高亮原句；“建议修订稿”页顶部有红色复核提示。
+[ ] 14. 设了 key 的同学：第一次审核会弹出“AI 数据发送确认”；选“仅本地检查”后总览里显示“AI 复核：没有使用”。
+[ ] 15. 先点“预览提取的文本”再审核：预览的步骤和审核结果一致。
+[ ] 16. 用 v6 盲测的 50 份公开 SOP（WEB_01～50）和 40 份有机 SOP（org_xx）再跑一遍，重点看之前报错/截断/漏报的那些。
+[ ] 17. 桌面窗口里按鼠标侧键“后退”，界面不应该回到 Loading 画面。
+[ ] 18. 中文模式审核 SOP_36（叠氮化钠）：第 5 步不能出现“严禁倾倒至标注的废液桶”，叠氮废液要进专用废液桶。
+[ ] 19. 中文模式审核 SOP_27、SOP_02、SOP_06：同一个问题不重复出现；SOP_02 不出现 AI 加的高风险；SOP_06 仍是 0 个问题。
+[ ] 20. 上传一本超过 6 万字的整本实验手册：应出现实验列表；点其中一个，只审核这个实验，报告里写明“只审核了手册中的一个实验”。
+[ ] 21. 用 Word 导出一份 AI 分段失败的长 SOP（或断网后审核长 SOP），未复核的步骤后面要有“AI 未复核，仅规则检查”。
+[ ] 11. 打开“问题”页，每个问题下面都有“相关视频与资料”；点几个链接看能不能打开、内容是否对得上这个问题
+        （中文界面点 B 站搜索，英文界面点 YouTube / 指南）。对不上的写进反馈。
+[ ] 10. 复测上次报告里的高危 SOP：15、16、17、19、20、34、36、37、38、39、40，
+        看问题是否都报出来了、安全版 SOP 里危险原句是否已改写（橙色 [修改]）
+
+第 4 项的 .docx 预期结果（规则检查下应该全部报出来，用 Gemini 时可能更多）：
+   第 1 步  高  没写护目镜 / 没写手套；中  没写实验服
+   第 2 步  高  Water is added to concentrated acid（水倒进浓酸）
+   第 3 步  高  No fume hood or ventilation（乙醚没有通风橱）
+   第 4 步  高  Separatory funnel is shaken without venting（不放气）
+   第 5 步  高  Open flame near flammable solvents + Solvent is evaporated by direct heating（明火蒸乙醚）
+   第 6 步  高  Hazardous waste is poured down the sink（酸倒水槽）
+   全文     高  No emergency information
+如果少报了哪一条，或者多报了不合理的，写进反馈里。
+
+
+五、反馈格式（发到小组群给 Eddie，最好带截图）
+----------------------------------------------
+测试人：
+电脑：Windows 版本或 macOS 版本（Intel / M 芯片）/ 有没有独立显卡
+用的 SOP：（粘贴原文或附文件）
+引擎：Gemini review / Rule-based check（看报告右上角）
+自动测试结果：（例如 39/39、15/15、16/16、14/14、18/18、33/33）
+界面语言 / 报告语言：（中文 / English）
+漏报：（它没发现但应该发现的安全问题）
+误报：（它报了但其实没问题的）
+界面问题：
+报错截图：
+
+
+六、常见问题
+------------
+Could not open requirements file      -> PowerShell 不在项目文件夹里，先 cd 进去，用 dir 确认能看到 requirements.txt
+No module named ...                   -> 依赖没装，或装到了别的 Python / conda 环境，在同一个环境里重新 pip install
+No module named train_safesop_ner     -> 文件多套了一层文件夹，把文件移到和 train_safesop_ner.py 同一层
+Model weights not found               -> 确认 safesop_ner\safesop_ner_head.safetensors 存在
+启动显示 No API key set               -> setx 后要关掉所有 PowerShell 重开；用 echo $env:GEMINI_API_KEY 检查
+报告写 the free quota is used up      -> 当天免费额度用完，换 gemini-3.5-flash-lite 或等第二天下午 3–4 点重置
+报告写 the API key was rejected       -> key 复制错了，重新复制再 setx 一次
+第一次启动很久没反应                  -> 第一次加载 torch 会慢一点，等 1 分钟；还不行就看报错
+报错 couldn't connect to huggingface.co -> 缺少 base_model 文件夹（解压不完整或用了旧版），重新解压 v7 压缩包
+双击 start.bat 闪退                   -> 看黑色窗口里的报错；运行 pip install pywebview，或在 start.bat 里设置 conda 环境
+双击 SafeSOP.exe 没反应               -> 第一次检查依赖要 10 秒左右，稍等；还是没反应就改用 start.bat，看黑色窗口里的报错
+SafeSOP.exe 打开的是浏览器不是窗口    -> 这台电脑装不上 pywebview，自动改用浏览器模式，功能一样；关掉任务栏里最小化的黑色窗口就退出
+用 conda 或虚拟环境的同学             -> SafeSOP.exe 会优先用文件夹里的 .venv；conda 环境请继续用 start.bat
+页面顶部出现 "SafeSOP has stopped"    -> 后台程序被关掉了（黑色窗口 / Mac 终端窗口被关），重新双击启动文件
+Mac：双击 start.command 没反应/被拦   -> 按住 control 点它 -> 打开；或在终端里 chmod +x start.command
+Mac：提示 externally-managed-environment -> 不要直接 pip install，用 start.command（它会装进 .venv）
+选了中文但报告是英文                  -> 没有设置 GEMINI_API_KEY，或 AI 暂时不可用（看报告下方的提示）；中文报告需要 AI
+同一份 SOP 两次结果不同               -> 看有没有"安全数据这次没查到"的黄色提示：联网后重新审核；用 AI 时措辞可能略有不同，但高风险问题不会消失
+出错想查原因                          -> SafeSOP-Auditor 文件夹里的 safesop.log（用 SafeSOP.exe 启动时才有），发给 Eddie
+用 conda 的同学                       -> 右键 start.bat -> 编辑，把 rem call conda activate YOUR_ENV_NAME 前面的 rem 删掉并换成你的环境名

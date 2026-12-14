@@ -1,0 +1,9 @@
+Nucleophilic Cyanation of Benzyl Chloride Using Sodium Cyanide
+(NaCN)
+SOP_37 | Source: http://www.orgsyn.org/demo.aspx?prep=CV1P0107
+Procedure
+1. Dissolve 2.5 g of sodium cyanide (NaCN) in 10 mL of water in a 100 mL round-bottom flask.
+2. Add 5.0 mL of benzyl chloride dissolved in 15 mL of EtOH and heat at reflux for 3 hours.
+3. Cool the reaction mixture and acidify with 1 M HCl to neutralize residual NaCN.
+4. Extract the organic product with 30 mL of diethyl ether and evaporate the solvent.
+5. Pour the aqueous layer into the acid waste carboy.

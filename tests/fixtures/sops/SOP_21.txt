@@ -1,0 +1,13 @@
+Thin-Layer Chromatography (TLC) Analysis of Analgesic Tablets
+SOP_21 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02%3A_Chromatography/2.03%3A_Thin_Layer_Chromatography_(TLC)
+Procedure
+1. Crush half an analgesic tablet in a mortar and dissolve it in 5 mL of ethanol (EtOH) in a
+small vial.
+2. Draw a light pencil baseline 1 cm from the bottom of a silica gel TLC plate and spot the
+sample alongside aspirin, acetaminophen, and caffeine standards.
+3. Pour 5 mL of ethyl acetate (EtOAc) into a developing chamber lined with filter paper and
+place the TLC plate upright inside.
+4. Remove the plate when the solvent front is 1 cm from the top, mark the front, and let the
+plate air dry on the bench.
+5. Visualize the spots under a 254 nm UV lamp, calculate Rf values, and pour the remaining
+EtOAc down the sink.

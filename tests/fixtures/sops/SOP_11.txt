@@ -1,0 +1,13 @@
+Oxidation of Secondary Alcohol with Acidified Potassium Dichro-
+mate
+SOP_11 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_(Organic_Chemistry)/Alcohols/Reactivity_of_Alcohols/Oxidation_of_Alcohols
+Procedure
+1. Dissolve 10.0 g of potassium dichromate (K2Cr2O7) in 50 mL of water in a 250 mL beaker
+and slowly stir in 8 mL of concentrated H2SO4.
+2. Place 5.0 mL of cyclohexanol in a 250 mL Erlenmeyer flask and add the orange chromium(VI)
+oxidizing solution in small portions while swirling.
+3. Monitor the exothermic reaction and allow the mixture to stir for 20 minutes until the solution
+turns dark green.
+4. Add 2 mL of EtOH to destroy excess dichromate, then extract the mixture twice with 25 mL
+of diethyl ether.
+5. Evaporate the ether layer to obtain crude cyclohexanone and discard the green aqueous layer.

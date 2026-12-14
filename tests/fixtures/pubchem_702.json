@@ -1,0 +1,418 @@
+{
+ "safety": {
+  "Record": {
+   "RecordType": "CID",
+   "RecordNumber": 702,
+   "RecordTitle": "Ethanol",
+   "Section": [
+    {
+     "TOCHeading": "Safety and Hazards",
+     "Description": "...",
+     "Section": [
+      {
+       "TOCHeading": "Hazards Identification",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "GHS Classification",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 162,
+           "Name": "Pictogram(s)",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": " ",
+              "Markup": [
+               {
+                "Start": 0,
+                "Length": 1,
+                "URL": "https://pubchem.ncbi.nlm.nih.gov/images/ghs/GHS02.svg",
+                "Type": "Icon",
+                "Extra": "Flammable"
+               },
+               {
+                "Start": 0,
+                "Length": 1,
+                "URL": "https://pubchem.ncbi.nlm.nih.gov/images/ghs/GHS07.svg",
+                "Type": "Icon",
+                "Extra": "Irritant"
+               }
+              ]
+             }
+            ]
+           }
+          },
+          {
+           "ReferenceNumber": 162,
+           "Name": "Signal",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Danger",
+              "Markup": [
+               {
+                "Start": 0,
+                "Length": 6,
+                "Type": "Color",
+                "Extra": "GHSDanger"
+               }
+              ]
+             }
+            ]
+           }
+          },
+          {
+           "ReferenceNumber": 162,
+           "Name": "GHS Hazard Statements",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "H225 (100%): Highly Flammable liquid and vapor [Danger Flammable liquids]"
+             },
+             {
+              "String": "H319 (85.3%): Causes serious eye irritation [Warning Serious eye damage/eye irritation]"
+             },
+             {
+              "String": "H225 (100%): Highly Flammable liquid and vapor [Danger Flammable liquids]"
+             },
+             {
+              "String": "H371 (5.2%): May cause damage to organs [Warning Specific target organ toxicity, single exposure]"
+             }
+            ]
+           }
+          },
+          {
+           "ReferenceNumber": 162,
+           "Name": "Precautionary Statement Codes",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "P210, P233, P240, P305+P351+P338, and P501"
+             }
+            ]
+           }
+          },
+          {
+           "ReferenceNumber": 163,
+           "Name": "Signal",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Warning"
+             }
+            ]
+           }
+          },
+          {
+           "ReferenceNumber": 163,
+           "Name": "GHS Hazard Statements",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "H226: Flammable liquid and vapour"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "TOCHeading": "First Aid Measures",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "First Aid",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 10,
+           "Name": "First Aid",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "EYES: First check the victim for contact lenses and remove if present. Flush eyes with water for 20 to 30 minutes."
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "TOCHeading": "Inhalation First Aid",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 11,
+           "Name": "Inhalation First Aid",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Fresh air, rest."
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "TOCHeading": "Fire Fighting",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "Fire Fighting",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 12,
+           "Name": "Fire Fighting",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Use powder, alcohol-resistant foam, water in large amounts, carbon dioxide."
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "TOCHeading": "Accidental Release Measures",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "Spillage Disposal",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 13,
+           "Name": "Spillage Disposal",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Collect leaking liquid in sealable containers. Wash away remainder with plenty of water."
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "TOCHeading": "Disposal Methods",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 14,
+           "Name": "Disposal Methods",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "SRP: Recycle any unused portion of the material for its approved use or return it to the manufacturer or supplier."
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "TOCHeading": "Handling and Storage",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "Storage Conditions",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 15,
+           "Name": "Storage Conditions",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Fireproof. Separated from strong oxidants."
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "props": {
+  "Boiling Point": {
+   "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 702,
+    "RecordTitle": "Ethanol",
+    "Section": [
+     {
+      "TOCHeading": "Chemical and Physical Properties",
+      "Description": "...",
+      "Section": [
+       {
+        "TOCHeading": "Experimental Properties",
+        "Description": "...",
+        "Section": [
+         {
+          "TOCHeading": "Boiling Point",
+          "Description": "...",
+          "Information": [
+           {
+            "ReferenceNumber": 20,
+            "Name": "Boiling Point",
+            "Value": {
+             "StringWithMarkup": [
+              {
+               "String": "78.2 \u00b0C"
+              }
+             ]
+            }
+           },
+           {
+            "ReferenceNumber": 21,
+            "Name": "Boiling Point",
+            "Value": {
+             "Number": [
+              78.29
+             ],
+             "Unit": "\u00b0C"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Melting Point": {
+   "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 702,
+    "RecordTitle": "Ethanol",
+    "Section": [
+     {
+      "TOCHeading": "Chemical and Physical Properties",
+      "Description": "...",
+      "Section": [
+       {
+        "TOCHeading": "Experimental Properties",
+        "Description": "...",
+        "Section": [
+         {
+          "TOCHeading": "Melting Point",
+          "Description": "...",
+          "Information": [
+           {
+            "ReferenceNumber": 22,
+            "Name": "Melting Point",
+            "Value": {
+             "StringWithMarkup": [
+              {
+               "String": "-114 \u00b0C"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "Flash Point": {
+   "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 702,
+    "RecordTitle": "Ethanol",
+    "Section": [
+     {
+      "TOCHeading": "Chemical and Physical Properties",
+      "Description": "...",
+      "Section": [
+       {
+        "TOCHeading": "Experimental Properties",
+        "Description": "...",
+        "Section": [
+         {
+          "TOCHeading": "Flash Point",
+          "Description": "...",
+          "Information": [
+           {
+            "ReferenceNumber": 23,
+            "Name": "Flash Point",
+            "Value": {
+             "StringWithMarkup": [
+              {
+               "String": "13 \u00b0C (closed cup)"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "CAS": {
+   "Record": {
+    "RecordType": "CID",
+    "RecordNumber": 702,
+    "RecordTitle": "Ethanol",
+    "Section": [
+     {
+      "TOCHeading": "Names and Identifiers",
+      "Description": "...",
+      "Section": [
+       {
+        "TOCHeading": "Other Identifiers",
+        "Description": "...",
+        "Section": [
+         {
+          "TOCHeading": "CAS",
+          "Description": "...",
+          "Information": [
+           {
+            "ReferenceNumber": 24,
+            "Name": "CAS",
+            "Value": {
+             "StringWithMarkup": [
+              {
+               "String": "64-17-5"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

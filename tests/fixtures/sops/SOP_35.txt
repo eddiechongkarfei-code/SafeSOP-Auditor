@@ -1,0 +1,10 @@
+Preparation of Benzoyl Chloride Using Thionyl Chloride (SOCl2)
+SOP_35 | Source: https://drexel.edu/ehs/resources/sop/thionyl-chloride/
+Procedure
+1. Place 5.0 g of benzoic acid in a 100 mL round-bottom flask and add 20 mL of anhydrous DCM
+and 2 drops of DMF.
+2. Add 6.0 mL of thionyl chloride (SOCl2) slowly to the flask and attach a reflux condenser.
+3. Heat the mixture at reflux for 2 hours as SO2 and HCl gases evolve.
+4. Evaporate excess SOCl2 and DCM on a rotary evaporator.
+5. Wash the glassware immediately with tap water in the sink and store any leftover SOCl2 in a
+tightly sealed glass bottle.

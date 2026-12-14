@@ -1,0 +1,7 @@
+flask
+torch
+transformers
+safetensors
+python-docx   # Word export
+pypdf         # reading PDF uploads
+pywebview     # desktop window (desktop.py)

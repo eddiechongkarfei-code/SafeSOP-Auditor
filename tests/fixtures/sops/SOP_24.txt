@@ -1,0 +1,12 @@
+Simple Distillation of an Ethanol-Water Mixture
+SOP_24 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/05%3A_Distillation/5.02%3A_Simple_Distillation
+Procedure
+1. Pour 50 mL of a 50% ethanol (EtOH) and water mixture into a 100 mL round-bottom flask
+and add two boiling chips.
+2. Assemble a simple distillation apparatus with a thermometer adapter, water-cooled condenser,
+and receiving graduated cylinder.
+3. Turn on the cooling water and heat the flask using a Bunsen burner until the liquid begins to
+boil gently.
+4. Collect the distillate in 5 mL fractions while recording the vapor temperature at each interval.
+5. Stop heating when 10 mL of liquid remains in the distilling flask, allow to cool, and pour the
+residue down the drain.

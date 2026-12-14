@@ -1,0 +1,41 @@
+{
+ "safety": {
+  "Record": {
+   "RecordType": "CID",
+   "RecordNumber": 5234,
+   "RecordTitle": "Sodium Chloride",
+   "Section": [
+    {
+     "TOCHeading": "Safety and Hazards",
+     "Description": "...",
+     "Section": [
+      {
+       "TOCHeading": "Hazards Identification",
+       "Description": "...",
+       "Section": [
+        {
+         "TOCHeading": "GHS Classification",
+         "Description": "...",
+         "Information": [
+          {
+           "ReferenceNumber": 30,
+           "Name": "GHS Hazard Statements",
+           "Value": {
+            "StringWithMarkup": [
+             {
+              "String": "Reported as not meeting GHS hazard criteria by 2394 of 2444 companies."
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "props": {}
+}

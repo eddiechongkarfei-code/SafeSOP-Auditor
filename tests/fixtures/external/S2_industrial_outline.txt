@@ -1,0 +1,21 @@
+Standard Operating Procedure: Make-up of an Acid Copper Electroplating Bath
+1. Purpose
+This SOP describes how to make up 1000 L of acid copper plating solution.
+2. Scope and safety
+2.1 Wear chemical splash goggles, a face shield and acid-resistant gloves.
+2.2 Never add water to the acid.
+3. Reagents and equipment
+98% sulfuric acid (100 L), copper(II) sulfate pentahydrate (200 kg), hydrochloric acid, deionised water, 1200 L PP tank, heater.
+4. Procedure
+4.1 Fill the PP tank with 600 L of deionised water.
+4.2 Slowly add 100 L of 98% sulfuric acid to the water while stirring.
+4.3 Dissolve 200 kg of copper(II) sulfate pentahydrate in the solution.
+4.4 Heat the bath to 40 °C with the immersion heater.
+4.5 Add 0.2 mL/L of hydrochloric acid.
+4.6 Top up to 1000 L with deionised water and mix for 30 min.
+5. Sampling and analysis
+5.1 Take a 100 mL sample and titrate the acid content.
+6. Waste
+6.1 Spent solution is collected in the labelled waste tank for treatment.
+7. Emergency
+7.1 For skin or eye contact, rinse with water for at least 15 minutes and seek medical attention.

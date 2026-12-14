@@ -1,0 +1,11 @@
+Synthesis of Aspirin from Salicylic Acid and Acetic Anhydride
+SOP_07 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs
+Procedure
+1. Weigh 2.0 g of salicylic acid into a dry 125 mL Erlenmeyer flask.
+2. Add 5.0 mL of acetic anhydride followed by 5 drops of concentrated H2SO4 carefully down
+the side of the flask and swirl gently.
+3. Heat the flask in a water bath at 75-85 C for 10 minutes to complete the acetylation.
+4. Cool the flask to room temperature, then place in an ice bath and add 50 mL of cold distilled
+water to decompose excess acetic anhydride.
+5. Collect the aspirin crystals by vacuum filtration, wash with ice-cold water, and test a small
+sample with 1% iron(III) chloride (FeCl3) solution.

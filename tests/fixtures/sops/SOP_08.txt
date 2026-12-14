@@ -1,0 +1,11 @@
+Fischer Esterification of Isopentyl Acetate Under Reflux
+SOP_08 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/Organic_Chemistry_Labs/Misc/Synthesis_of_Isopentyl_Acetate
+Procedure
+1. Place 15 mL of isopentyl alcohol and 20 mL of glacial acetic acid into a 100 mL round-bottom
+flask.
+2. Slowly add 4 mL of concentrated sulfuric acid while swirling, and add two boiling stones.
+3. Attach a water-cooled reflux condenser and heat the mixture at reflux for 60 minutes.
+4. Cool to room temperature, transfer to a separatory funnel, wash with cold water, and extract
+twice with 25 mL of 5% NaHCO3 solution.
+5. Dry the organic layer over anhydrous MgSO4, decant, and purify by fractional distillation
+collecting the 134-143 C fraction.

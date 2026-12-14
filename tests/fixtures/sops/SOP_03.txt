@@ -1,0 +1,12 @@
+Preparation of Copper(II) Sulfate Pentahydrate Standard Solution
+SOP_03 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs
+Procedure
+1. Accurately weigh 1.25 g of copper(II) sulfate pentahydrate (CuSO4 ·5H2O) on an analytical
+balance and transfer it into a 100 mL beaker.
+2. Add 40 mL of deionized water and stir with a glass rod until the blue solid dissolves completely.
+3. Transfer the solution quantitatively through a funnel into a 100 mL volumetric flask and rinse
+the beaker twice with deionized water.
+4. Dilute to the calibration mark with deionized water, stopper the flask, and invert 10 times to
+mix thoroughly.
+5. Transfer an aliquot to a cuvette to measure absorbance at 810 nm, then pour the leftover
+solution down the drain.

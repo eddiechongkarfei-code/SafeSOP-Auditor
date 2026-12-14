@@ -1,0 +1,12 @@
+Flash Column Chromatography Using Silica Gel and Chlorofor-
+m/Hexanes
+SOP_31 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/02%3A_Chromatography/2.04%3A_Column_Chromatography
+Procedure
+1. Scoop 15 g of dry silica gel powder on the open lab bench and slurry it with 40 mL of hexanes.
+2. Pour the slurry into a glass chromatography column and tap gently to pack the bed.
+3. Dissolve 0.20 g of the ferrocene/acetylferrocene mixture in 2 mL of chloroform (CHCl3) and
+load it onto the top of the column.
+4. Elute the first yellow band with hexanes, then switch to 1:1 CHCl3/hexanes to elute the
+second orange band.
+5. Evaporate the collected fractions on a hot plate and dump the wet silica gel into the regular
+trash bin.

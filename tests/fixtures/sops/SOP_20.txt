@@ -1,0 +1,12 @@
+Catalytic Hydrogenation of an Alkene Using 10% Pd/C and Hy-
+drogen Gas
+SOP_20 | Source: https://www.ehs.uci.edu/sop/hydrogenation-sop.pdf
+Procedure
+1. Weigh 0.20 g of dry 10% Pd/C catalyst into a 100 mL round-bottom flask.
+2. Add 30 mL of methanol (MeOH) and 2.0 g of trans-stilbene to the flask.
+3. Attach a balloon filled with hydrogen gas (H2) to the flask and stir vigorously at room tem-
+perature for 4 hours.
+4. Remove the balloon and filter the reaction mixture through a pad of Celite on a Buchner
+funnel under vacuum until the filter cake is completely dry.
+5. Throw the used Celite and Pd/C filter paper into the regular laboratory trash and evaporate
+the methanol filtrate.

@@ -1,0 +1,16 @@
+[Compliant SOP] Recrystallization of Acetanilide from Ethyl Ac-
+etate with Full Controls
+SOP_25 | Source: https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/03%3A_Crystallization
+Procedure
+1. Put on ANSI-approved chemical splash goggles, nitrile gloves, a buttoned flame-resistant lab
+coat, long trousers, and closed-toe shoes. Confirm the locations of the eyewash, safety shower,
+CO2 fire extinguisher, and spill kit.
+2. Inside a certified chemical fume hood with the sash lowered and all ignition sources removed,
+weigh 1.0 g of crude acetanilide into a 50 mL Erlenmeyer flask.
+3. Add 10 mL of ethyl acetate (EtOAc) and warm gently on a spark-free hot plate set to 75 C
+until the solid dissolves.
+4. Allow the solution to cool slowly to room temperature, then chill in an ice-water bath for 15
+minutes and isolate crystals by vacuum filtration.
+5. Collect all EtOAc filtrates and rinses in the labeled non-halogenated organic solvent waste
+carboy. In case of skin or eye contact, flush with water for 15 minutes and seek medical
+attention.

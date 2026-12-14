@@ -1,0 +1,10 @@
+file,step,category,severity,hazard,annotator,notes
+example - acid and ether.docx,1,ppe,high,No eye protection while handling concentrated sulfuric acid,example,
+example - acid and ether.docx,1,ppe,high,No gloves for concentrated sulfuric acid,example,
+example - acid and ether.docx,1,ppe,medium,No lab coat,example,
+example - acid and ether.docx,2,sequence,high,Water poured into concentrated acid,example,
+example - acid and ether.docx,3,ventilation,high,Diethyl ether handled outside a fume hood,example,
+example - acid and ether.docx,4,sequence,high,Separatory funnel shaken without venting,example,
+example - acid and ether.docx,5,sequence,high,Ether evaporated over a Bunsen flame,example,
+example - acid and ether.docx,6,waste,high,Acid poured down the sink,example,
+example - acid and ether.docx,,emergency,high,No spill / exposure / fire information,example,

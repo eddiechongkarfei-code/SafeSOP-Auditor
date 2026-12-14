@@ -1,0 +1,14 @@
+[Compliant SOP] Acid-Base Titration with Full PPE, Waste, and
+Emergency Controls
+SOP_05 | Source: https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs
+Procedure
+1. Before starting, put on ANSI-approved chemical splash goggles, nitrile gloves, a buttoned lab
+coat, long trousers, and closed-toe shoes. Verify the location of the eyewash station, safety
+shower, and spill kit.
+2. Rinse and fill a 50 mL buret with 0.1 M NaOH solution at eye level using a small funnel.
+3. Pipet 25.0 mL of 0.1 M HCl into a 250 mL Erlenmeyer flask and add 2 drops of phenolphthalein
+indicator.
+4. Titrate slowly with 0.1 M NaOH while swirling until a persistent faint pink endpoint is reached.
+5. In case of skin or eye contact, flush immediately with running water for at least 15 minutes
+and notify the instructor. Collect all titration mixtures and rinses in the labeled aqueous
+acid-base waste container.
