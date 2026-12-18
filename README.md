@@ -13,8 +13,10 @@ exportable as Word).
    - Windows: double-click `SafeSOP.exe` (or `install.bat` the first time).
    - macOS: double-click `start.command`.
    - Any system: `pip install -r requirements.txt`, then `python app.py`, then open http://127.0.0.1:8000
-4. Optional AI review and Chinese output: set a free Gemini key (https://aistudio.google.com/apikey) as the
-   environment variable `GEMINI_API_KEY` before starting. Without a key, SafeSOP runs the rule-based check only.
+4. Optional AI review and Chinese output: get a free Gemini key (https://aistudio.google.com/apikey), then on Windows
+   double-click `start_with_gemini.bat` and paste the key when asked (it is used for that run only and not saved).
+   You can also set the environment variable `GEMINI_API_KEY` yourself. Without a key, SafeSOP runs the rule-based
+   check only.
 
 The DistilBERT base model (`base_model/`, about 260 MB) is too large for this repository. On the first start the app
 downloads it from Hugging Face automatically, so the first start needs internet.
