@@ -13,7 +13,8 @@ exportable as Word).
    - Windows: double-click `SafeSOP.exe` (or `install.bat` the first time).
    - macOS: double-click `start.command`.
    - Any system: `pip install -r requirements.txt`, then `python app.py`, then open http://127.0.0.1:8000
-4. Optional AI review and Chinese output: get a free Gemini key (https://aistudio.google.com/apikey), then on Windows
+4. Optional AI review and Chinese output: on Windows, double-click `start_with_gemini.bat` and type your Gemini key
+   when asked (the key is not saved). Or: get a free Gemini key (https://aistudio.google.com/apikey), then on Windows
    double-click `start_with_gemini.bat` and paste the key when asked (it is used for that run only and not saved).
    You can also set the environment variable `GEMINI_API_KEY` yourself. Without a key, SafeSOP runs the rule-based
    check only.
