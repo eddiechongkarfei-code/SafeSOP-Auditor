@@ -17,9 +17,10 @@ python tests\test_report_v12.py
 python tests\test_report_v13.py
 python tests\test_sds.py
 python tests\test_links.py
+python tests\test_gemini_native.py
 ```
 
-Expected: every file ends with all tests passed (525 tests in total):
+Expected: every file ends with all tests passed (540 tests in total):
 
 | File | Passed |
 |---|---|
@@ -35,6 +36,7 @@ Expected: every file ends with all tests passed (525 tests in total):
 | test_report_v13 | 68/68 |
 | test_sds | 33/33 |
 | test_links | 13/13 |
+| test_gemini_native | 15/15 |
 
 The tests use the team's test SOPs in `tests/fixtures` (40 SOPs with planted hazards, public web SOPs and external
 formats). They do not need an API key or internet.

@@ -29,7 +29,7 @@ finding → revised SOP with every change marked.
 The output is a draft for review by a qualified person, not a replacement for your institution's safety approval.
 
 ## Testing
-See [TESTING.md](TESTING.md): 525 automated tests, a sample SOP with planted hazards in `sample_sops/`, and the
+See [TESTING.md](TESTING.md): 540 automated tests, a sample SOP with planted hazards in `sample_sops/`, and the
 expected results.
 
 ## Details

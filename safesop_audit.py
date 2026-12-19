@@ -3011,9 +3011,14 @@ def _llm_config():
     """Pick the AI reviewer from environment variables, or None for rules only."""
     if os.environ.get("ANTHROPIC_API_KEY"):
         return {"kind": "claude", "key": os.environ["ANTHROPIC_API_KEY"], "model": CLAUDE_MODEL, "label": "Claude review"}
-    if os.environ.get("GEMINI_API_KEY"):
+    if os.environ.get("GEMINI_API_KEY") and os.environ.get("SAFESOP_LLM_URL"):
         return {"kind": "openai", "key": os.environ["GEMINI_API_KEY"], "label": "Gemini review",
-                "url": os.environ.get("SAFESOP_LLM_URL", "https://generativelanguage.googleapis.com/v1beta/openai/"),
+                "url": os.environ["SAFESOP_LLM_URL"], "model": os.environ.get("SAFESOP_LLM_MODEL", "gemini-3.8-flash")}
+    if os.environ.get("GEMINI_API_KEY"):
+        # Google's own API: it accepts the old AIza... keys and the new AQ.... keys (the OpenAI-compatible route
+        # answers HTTP 400 to AQ. keys, which AI Studio now issues by default)
+        return {"kind": "gemini", "key": os.environ["GEMINI_API_KEY"], "label": "Gemini review",
+                "url": os.environ.get("SAFESOP_GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta"),
                 "model": os.environ.get("SAFESOP_LLM_MODEL", "gemini-3.8-flash")}
     if os.environ.get("SAFESOP_LLM_URL") and os.environ.get("SAFESOP_LLM_MODEL"):
         return {"kind": "openai", "key": os.environ.get("SAFESOP_LLM_KEY", "none"), "label": "AI review",
@@ -3027,6 +3032,13 @@ def _call_llm(cfg, prompt, timeout):
         url = "https://api.anthropic.com/v1/messages"
         headers = {"content-type": "application/json", "x-api-key": cfg["key"], "anthropic-version": "2023-06-01"}
         body = {"model": cfg["model"], "max_tokens": 12000, "temperature": 0, "messages": [{"role": "user", "content": prompt}]}
+    elif cfg["kind"] == "gemini":
+        url = cfg["url"].rstrip("/") + "/models/" + urllib.parse.quote(cfg["model"]) + ":generateContent"
+        headers = {"content-type": "application/json", "x-goog-api-key": cfg["key"]}
+        gen = {"temperature": 0, "maxOutputTokens": 16000}
+        if not cfg.get("no_json_mode"):
+            gen["responseMimeType"] = "application/json"
+        body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": gen}
     else:
         url = cfg["url"].rstrip("/") + "/chat/completions"
         headers = {"content-type": "application/json", "authorization": f"Bearer {cfg['key']}"}
@@ -3039,12 +3051,26 @@ def _call_llm(cfg, prompt, timeout):
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             data = json.loads(resp.read())
     except urllib.error.HTTPError as e:
+        if e.code == 400 and cfg["kind"] == "gemini":
+            try:
+                detail = e.read().decode("utf-8", "replace")
+            except Exception:
+                detail = ""
+            if "API_KEY_INVALID" in detail or "API key not valid" in detail or "UNAUTHENTICATED" in detail:
+                # Gemini answers a wrong key with 400: report it as a rejected key
+                raise urllib.error.HTTPError(e.url, 401, "API key not valid", e.headers, None) from None
         if e.code == 400 and cfg["kind"] != "claude" and not cfg.get("no_json_mode"):
             cfg["no_json_mode"] = True                  # a server without JSON mode or max_tokens: ask again without them
             return _call_llm(cfg, prompt, timeout)
         raise
     if cfg["kind"] == "claude":
         return "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
+    if cfg["kind"] == "gemini":
+        candidates = data.get("candidates") or []
+        if not candidates:
+            return ""                                   # blocked or empty: _ask_json reports it as unreadable and retries
+        parts = (candidates[0].get("content") or {}).get("parts") or []
+        return "".join(p.get("text", "") for p in parts if not p.get("thought"))
     return data["choices"][0]["message"]["content"] or ""
 
 
